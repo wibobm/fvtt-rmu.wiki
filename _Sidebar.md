@@ -37,7 +37,3 @@
 * [[Talents]]
 * [[Resting]]
 * [[Levelling Up]]
-
-## Project Links
-* [Main Repository](https://github.com/wibobm/fvtt-rmu)
-* [Report an Issue](https://github.com/wibobm/fvtt-rmu/issues)

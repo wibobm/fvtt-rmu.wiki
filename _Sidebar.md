@@ -35,5 +35,6 @@
 * [[Conditions and effects]]
 * [[Inventory]]
 * [[Talents]]
+* [[Combat Tracker]]
 * [[Resting]]
 * [[Levelling Up]]

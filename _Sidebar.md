@@ -8,11 +8,9 @@
 
 ## Tutorials
 
-### System Settings and Options
+### [[System Settings and Options]]
 
-### Using the Compendium
-* [[Actors]]
-* [[Items]]
+### [[Using the Compendium]]
 
 ### Set-up
 * [[Character Creation]]

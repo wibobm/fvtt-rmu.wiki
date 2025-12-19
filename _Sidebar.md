@@ -8,6 +8,8 @@
 
 ## Tutorials
 
+### System Settings and Options
+
 ### Using the Compendium
 * [[Actors]]
 * [[Items]]

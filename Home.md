@@ -15,6 +15,10 @@ Rolemaster Unified (core system and official modules covering Spell Law, Creatur
 
 // Notes on installing system inside Foundry
 
+// Notes on installing official modules inside Foundry
+
+// Creating your first Rolemaster Unified world
+
 ## Introduction
 
 // Notes on RMU for FoundryVTT and its features

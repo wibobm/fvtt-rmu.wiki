@@ -7,6 +7,11 @@
 * [[Recommended RMU Compatible Modules]]
 
 ## Tutorials
+
+### Using the Compendium
+* [[Actors]]
+* [[Items]]
+
 ### Set-up
 * [[Character Creation]]
 * [[Item Creation]]

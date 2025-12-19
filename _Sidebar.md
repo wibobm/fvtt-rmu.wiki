@@ -1,4 +1,4 @@
-* [[Home]]
+[[Home]]
 
 ## Tutorials
 ### Set-up

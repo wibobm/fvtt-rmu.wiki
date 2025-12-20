@@ -44,5 +44,3 @@ These are either Foundry-related or implement official optional rules within Cor
 * **Optional Gritty Poison & Disease**: treat all characters and creatures as level 5 for resisting poisons and diseases.
 * **Show Inspector Tab [GM only]**: enable the inspector tab which shows all Foundry items on an actor.
 * **Allow Late Racial Changes [GM only]**: allow the race of a character to be changed after initial character creation.
-
-// continue...

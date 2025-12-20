@@ -16,15 +16,35 @@ If you download these and store them in your "data", you can enable the token ar
 <br>
 <div><img src="https://raw.githubusercontent.com/wibobm/fvtt-rmu/main/assets/screenshots/game_settings_creature_law.png" alt="Game Setting for RMU Creature Law I" width="500"></div>
 
-## JB2A (Jules & Ben's Animated Assets)
+## JB2A (Jules & Ben's Animated Assets) and PSFX (Peri's Sound Effects)
 
 https://www.patreon.com/c/JB2A
 
-## PSFX (Peri's Sound Effects)
-
 https://www.patreon.com/c/PeriSFX/posts
+
+Rolemaster Unified includes a csv file that sets JB2A animations and PSFX sound effects to many actions (attacks, skills, spell casting and spell effects, etc.). If you have either the free or premium versions of their modules installed and enabled, along with the module Sequencer, then in "Game Settings" under "Rolemaster Unified (RMU) + Core Law" enable the optional JB2A & PSFX Preset Effects option.
+
+<div><img src="https://raw.githubusercontent.com/wibobm/fvtt-rmu/main/assets/screenshots/JB2A_PSFX_setting.png" alt="Game Setting for enabling JB2A and PSFX Preset Effects" width="500"></div>
+
+You can create your own preset csv file and set your own effects:
+* Combined Key for the effect (e.g. "Attack.Melee.Greater Hafted.Great Mace" or "SCR.U.Blood Law.Staunch Wound V"
+Visual FX
+* origin1 and origin2 take the Sequencer key for the visual FX to show at the origin of the effect (usually the attacker or spellcaster)
+* persist_origin1 and persist_origin2 take a TRUE or FALSE value for if the effect should persist
+* target1 takes the Sequencer key for the visual FX to show at the target of the effect
+* persist_target1 takes a TRUE or FALSE value for if the effect should persist
+Sound FX
+* sound1, sound2, sound3 and sound4 take the Sequencer key for the sound FX and are played in sequence
+
+Note that Sequencer keys can take multiple values if you want the effect to be random from a set of values, e.g.: "jb2a.glaive.melee.{01,02}.{white,dark_orangepurple,orange,blue,purple,black}.{0,1,2,3,4,5}"
 
 ## Dependencies
 
 ### Sequencer
 Both JB2A and PSFX require the Sequencer module to be installed. If you install either JB2A or PSFX inside Foundry, it will prompt you to also install Sequencer.
+
+# Other Compatible Modules
+Most system-agnostic modules should work with Rolemaster Unified.
+
+The following modules have been tested and are known to work with the RMU system:
+* Dice So Nice!

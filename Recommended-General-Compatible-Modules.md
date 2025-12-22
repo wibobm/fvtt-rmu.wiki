@@ -26,6 +26,10 @@ Rolemaster Unified includes a csv file that sets JB2A animations and PSFX sound 
 
 <div><img src="https://raw.githubusercontent.com/wibobm/fvtt-rmu/main/assets/screenshots/JB2A_PSFX_setting.png" alt="Game Setting for enabling JB2A and PSFX Preset Effects" width="500"></div>
 
+Both male and female spell casting chants can also be configured for each actor on their first tab.
+
+<div><img src="https://raw.githubusercontent.com/wibobm/fvtt-rmu/main/assets/screenshots/actor_voice_options.png" alt="Voice Configuration on Actors" width="500"></div>
+
 You can create your own preset csv file and set your own effects:
 * Combined Key for the effect (e.g. "Attack.Melee.Greater Hafted.Great Mace" or "SCR.U.Blood Law.Staunch Wound V"
 Visual FX

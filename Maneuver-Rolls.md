@@ -18,3 +18,9 @@
 3. The results of the roll will be shown in the chat sidebar.
 
 ![Maneuver Roll Chat Result](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/skill_roll_chat.png?raw=true)
+
+## Exceptions
+
+Some maneuver roll dialogs are slightly different but follow the same general pattern. For example, the Physical Endurance maneuver roll (found on the Conditions tab) is pre-configured to show it is always an absolute maneuver. It also includes the specific penalty table for endurance modifiers.
+
+![Physical Endurance Maneuver Dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/physical_endurance_roll_dialog.png?raw=true)

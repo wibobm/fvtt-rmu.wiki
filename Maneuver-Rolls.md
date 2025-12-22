@@ -1,0 +1,16 @@
+# Maneuver Rolls (absolute and percentage)
+
+1. Click on the roll button for the skill on the skills tab of the actor sheet.
+
+![Maneuver Roll Button on skills tabs on actor sheet](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/skills.png?raw=true)
+
+2. Complete the options in the popup dialog.
+
+  * Select Absolute or Percentage for the type of maneuver roll.
+  * Select the difficulty given by the GM.
+  * If the maneuver is opposed, e.g., stalking vs. perception, click the Opposed Maneuver checkbox and enter the opposed roll value.
+  * If you have made a mediation (to gain a roll bonus) or fortitude (to potentially reduce injury penalties) maneuver roll, enter its results.
+  * Enter any specific modifiers, such as how encumbrance or armor penalties should affect the roll (e.g. 3x when swimming).
+  * Add any other modifiers not already shown.
+
+![Maneuver Roll Dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/skill_roll_dialog.png?raw=true)

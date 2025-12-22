@@ -14,3 +14,7 @@
   * Add any other modifiers not already shown.
 
 ![Maneuver Roll Dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/skill_roll_dialog.png?raw=true)
+
+3. The results of the roll will be shown in the chat sidebar.
+
+![Maneuver Roll Chat Result](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/skill_roll_chat.png?raw=true)

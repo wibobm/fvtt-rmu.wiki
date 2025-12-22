@@ -28,7 +28,7 @@
 
 ### Playing
 * [[Rolls]]
-  * [[Maneuvers]]
+  * [[Maneuver Rolls]]
   * [[Arms]]
   * [[Spells]]
   * [[Resistances]]

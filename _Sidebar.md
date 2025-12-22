@@ -28,10 +28,10 @@
 
 ### Playing
 * [[Rolls]]
-  * Skills
-  * Arms
-  * Spells
-  * Resistances
+  * [[Maneuvers]]
+  * [[Arms]]
+  * [[Spells]]
+  * [[Resistances]]
 * [[Conditions and effects]]
 * [[Inventory]]
 * [[Talents]]

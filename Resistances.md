@@ -16,4 +16,4 @@ In this case Ernien failed to save against Xarek's Jolts III spell and is now st
 
 ![Resistance roll chat result](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/resistance_roll_chat_result.png?raw=true)
 
-For this example there is no "Apply" button on the chat card so the results must be applied manually by the player (on the Conditions tab of their actor sheet) or by the GM (using the [[Scene Conditions]] Button on the token bar).
+For this example there is no "Apply" button on the chat card so the results must be applied manually by the player (on the [[Conditions and effects]] tab of their actor sheet) or by the GM (using the [[Scene Conditions]] Button on the token bar).

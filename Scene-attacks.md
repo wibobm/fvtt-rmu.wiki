@@ -1,4 +1,4 @@
-Found on the Token bar at the top left of the canvas, this allows the GM to make an attack on the targeted token from the "scene".
+Found on the Token bar at the top left of the canvas, this allows the GM to make an attack on the targeted token from the "scene", e.g., for traps, or for some spells/items that are not fully automated yet.
 
 ![Scene Attack Button](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/scene_attack.png?raw=true)
 

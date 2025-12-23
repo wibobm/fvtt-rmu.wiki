@@ -1,5 +1,3 @@
-# Breakage
-
 If a breakage roll must be made for an item, it can be rolled by pressing the Breakage button in the STR column on the Inventory tab.
 
 ![Inventory tab showing items and their breakage buttons](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/inventory_tab.png?raw=true)

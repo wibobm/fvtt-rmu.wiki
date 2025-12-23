@@ -6,6 +6,10 @@ Most rolls follow the same pattern. Click the relevant button on the actor sheet
 * Arms
 * Spells
 * Resistances
+* [[Breakage]]
+* [[Scene attacks]]
+* [[Scene criticals]]
+* [[Scene conditions]]
 
 ## Tooltips
 

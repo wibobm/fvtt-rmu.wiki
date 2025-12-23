@@ -44,5 +44,6 @@
 * [[Levelling Up]]
 
 ### Other
+* [[APIs and Macros]]
 * [[FAQ]]
 * [[Tips]]

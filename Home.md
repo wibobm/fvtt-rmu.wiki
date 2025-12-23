@@ -19,6 +19,10 @@ Rolemaster Unified (core system and official modules covering Spell Law, Creatur
 
 // Creating your first Rolemaster Unified world
 
+## Where to get support
+
+Join the Official [Iron Crown Enterprises Discord](https://discord.gg/7fYkMHZ) where there is a dedicated #foundry channel .
+
 ## Introduction
 
 // Notes on RMU for FoundryVTT and its features

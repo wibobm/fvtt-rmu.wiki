@@ -32,6 +32,7 @@
   * [[Arms]]
   * [[Spells]]
   * [[Resistances]]
+  * [[Breakage]]
 * [[Conditions and effects]]
 * [[Inventory]]
 * [[Talents]]

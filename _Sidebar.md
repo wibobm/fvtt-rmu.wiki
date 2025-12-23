@@ -12,6 +12,8 @@
 
 ### [[Using the Compendium]]
 
+### [[Journals]]
+
 ### Set-up
 * [[Character Creation]]
 * [[Item Creation]]

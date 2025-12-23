@@ -1,5 +1,3 @@
-# Talents
-
 On this page:
 * Where to find Talents
 * How to add, remove or change Talents

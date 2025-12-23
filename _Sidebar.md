@@ -40,3 +40,7 @@
 * [[Combat Tracker]]
 * [[Resting]]
 * [[Levelling Up]]
+
+### Other
+* [[FAQ]]
+* [[Tips]]

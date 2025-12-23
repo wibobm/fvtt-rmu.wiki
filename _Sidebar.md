@@ -21,6 +21,7 @@
     * Coins
     * General equipment
     * Weapons
+    * Magic items
   * [[Races]]
   * [[Cultures]]
   * [[Professions]]

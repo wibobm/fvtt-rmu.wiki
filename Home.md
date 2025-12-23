@@ -24,6 +24,8 @@ Rolemaster Unified (core system and official modules covering Spell Law, Creatur
 
 // Notes on installing official modules inside Foundry
 
+// And special notes for hosted services
+
 // Creating your first Rolemaster Unified world
 
 ## Where to get support

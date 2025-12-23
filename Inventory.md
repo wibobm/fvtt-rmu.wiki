@@ -1,5 +1,3 @@
-# Inventory
-
 On this page:
 
 * The Inventory tab

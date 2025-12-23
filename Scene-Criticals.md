@@ -1,6 +1,6 @@
 Found on the Token bar at the top left of the canvas, this allows the GM to roll a critical on the targeted token from the "scene".
 
-![Scene Attack Button](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/scene_critical.png?raw=true)
+![Scene Critical Button](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/scene_critical.png?raw=true)
 
 Target a token and click the Scene Critical Button and you (as a GM) will the Scene Critical dialog.
 

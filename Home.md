@@ -2,6 +2,13 @@
 
 See the sidebar on the right to navigate through this wiki.
 
+On this page:
+* Requirements
+* Where to buy
+* How to install
+* Where to get support
+* Introduction to Rolemaster Unified for FoundryVTT
+
 ## Requirements
 
 **System requirements**: FoundryVTT v13 or higher
@@ -9,7 +16,7 @@ See the sidebar on the right to navigate through this wiki.
 ## Where to buy
 Rolemaster Unified (core system and official modules covering Spell Law, Creature Law and Treasure Law) can be purchased from [[link]]
 
-## How to Install
+## How to install
 
 // Notes on linking DriveThru and Foundry Premium
 
@@ -23,7 +30,7 @@ Rolemaster Unified (core system and official modules covering Spell Law, Creatur
 
 Join the Official [Iron Crown Enterprises Discord](https://discord.gg/7fYkMHZ) where there is a dedicated #foundry channel .
 
-## Introduction
+## Introduction to Rolemaster Unified for FoundryVTT
 
 // Notes on RMU for FoundryVTT and its features
 

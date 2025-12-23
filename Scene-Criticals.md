@@ -1,4 +1,4 @@
-Found on the Token bar at the top left of the canvas, this allows the GM to roll a critical on the targeted token from the "scene".
+Found on the Token bar at the top left of the canvas, this allows the GM to roll a critical on the targeted token from the "scene". This is useful for things like spells or items which are not fully automated yet. This button should not be used for characters or creatures attacking each other, where any critical is rolled as part of the normal attack (done from their actor sheets).
 
 ![Scene Critical Button](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/scene_critical.png?raw=true)
 

@@ -1,5 +1,3 @@
-# Resting
-
 On this page:
 
 * How to rest

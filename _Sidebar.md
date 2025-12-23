@@ -10,9 +10,9 @@
 
 ### [[System Settings and Options]]
 
-### [[Using the Compendium]]
+### [[Using the Official Compendiums]]
 
-### [[Journals]]
+### [[Using the Official Journals]]
 
 ### Set-up
 * [[Character Creation]]

@@ -10,6 +10,8 @@ On this page:
 
 The inventory tab shows the character's current weight carried and any encumbrance penalties. Below this is the main inventory where you can add and remove items by dragging them from the sidebar (either the Items sidebar or from Item Compendium).
 
+Note that any weapon, armor, ammo, or clothing item dragged from the Official compendiums (Core Law or Treasure Law) will auto-size to the character they are dragged to, so a weapon dragged to a goblin will be small in size and weight. Item size can still be changed inside the Item Sheet, so if the goblin wanted to use a medium sized weapon they can.
+
 ![Inventory Tab](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/inventory_tab.png?raw=true)
 
 Some items can be configured as containers within their Item Sheet. These items can then store items inside them (and, if they are containers, more items inside them, etc). Containers can be collapsed and expanded by clicking the chevron (>) on the far right of the item.

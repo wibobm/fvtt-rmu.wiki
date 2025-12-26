@@ -7,6 +7,8 @@ The Core Law compendiums contain Foundry items needed to create playable charact
 * See [[Character Creation]] and [[Levelling Up]] for how to use races, cultures, professions and talents/flaws.
 * See [[Inventory]] for more information on using equipment and accessories.
 
+![Core Law Compendium](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/compendium_core_law.png?raw=true)
+
 # Spell Law
 
 The Spell Law compendium contains Foundry items needed to spellcasting including all spells and spell lists. In most cases these are added to actors during [[Character Creation]] or [[Levelling Up]].
@@ -24,3 +26,7 @@ If you have set up Forgotten Adventures Topdown Tokens (see [[Recommended Genera
 Likewise, if the creature's description says it might carry weapons or armor, then these will also be randomly generated when the creature is dragged to the canvas from an appropriate selection based on either the skills the creature has or its descriptive text.
 
 The compendium also includes all the additional talents and flaws published in the book, which can be used on any actor during [[Character Creation]] or [[Levelling Up]].
+
+# Roll Tables
+
+Although some compendia include Roll Tables, e.g. for attacks or criticals, in most cases you will never need to use these. Instead, access them via the in-game [[Scene Attacks]] and [[Scene Criticals]], which offer much more functionality.

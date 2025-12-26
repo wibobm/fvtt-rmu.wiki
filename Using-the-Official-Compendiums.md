@@ -13,6 +13,14 @@ The Spell Law compendium contains Foundry items needed to spellcasting including
 
 # Treasure Law
 
-The Treasure Law compendium includes additional professions, spells, spell lists, and equipment and accessories (and magic items).
+The Treasure Law compendium includes additional professions, spells, spell lists, and equipment and accessories (and magic items). Again, these are usually added to actors during [[Character Creation]] or [[Levelling Up]], or dragged to [[Inventory]].
 
 # Creature Law I
+
+The Creature Law compendium contains every creature included in the book, pre-created and ready to use by dragging it to either the sidebar or directly to the canvas.
+
+If you have set up Forgotten Adventures Topdown Tokens (see [[Recommended General Compatible Modules]]), then dragging a creature to the canvas will generate the token with pre-made token art which might be randomised if more than one variant is available.
+
+Likewise, if the creature's description says it might carry weapons or armor, then these will also be randomly generated when the creature is dragged to the canvas from an appropriate selection based on either the skills the creature has or its descriptive text.
+
+The compendium also includes all the additional talents and flaws published in the book, which can be used on any actor during [[Character Creation]] or [[Levelling Up]].

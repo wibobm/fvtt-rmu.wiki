@@ -1,4 +1,3 @@
-# Recommended Asset Modules
 The following have been tested with Rolemaster Unified. The RMU system will recognize they are enabled and will use them if they are activated.
 
 The three asset collections/modules below are available for free or as premium. The best experience requires the premium content, but the Rolemaster Unified system will work with either. At the time of writing, all premium versions only required one month of Patreon subscription to access their entire back catalogues of assets.

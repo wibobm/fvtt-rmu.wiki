@@ -32,6 +32,10 @@ Although this guide is set out in steps, you can move forward and backwards betw
 
 ![Character Creation Action Bar](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_action_bar.png?raw=true)
 
+You can track character creation in the checklist. You cannot finish character creation until each step is complete.
+
+![Character Creation Checklist](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_checklist.png?raw=true)
+
 ## Step 1: Choose your race, culture and profession
 
 The first thing to do with any character is select its race, culture and profession. Either go to the one of the official compendia and drag the race, culture and profession items onto the sheet, or choose one of your own from your Items sidebar. In this example, we have dragged the Dwarf, Highland and Bard items to the sheet, and this has updated the title block of the actor sheet.
@@ -54,8 +58,27 @@ You can now select some basic characteristics for the character:
 
 You have three options for how to generate potential and temporary stats for the character:
 
-* **Roll Stats**: Roll all stats randomly
-* **Purchase Stats**: Roll potential stats randomly and purchase starting potential stats using points
-* **Enter Stats**: Manually assign stats to both potential and temporary stats
+* **Roll Stats**: Roll all stats randomly. After the rolls are complete, you will see the results and be given the option of making stat boosts and stat swaps (depending on the power level).
+* **Purchase Stats**: Roll potential stats randomly and purchase starting potential stats using points. After the rolls are complete, you will see the results and can then increase or decrease the potential stats until all points are spent. You can also make stat swaps.
+* **Enter Stats**: Manually assign stats to both potential and temporary stats. After the rolls are complete, you will see the results. You cannot make any other changes.
 
 ![Generate Stat options](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_generate_stats.png?raw=true)
+
+### Roll Stats
+
+![Roll Stats](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_roll_stats.png?raw=true)
+
+### Purchase Stats
+
+![Purchase Stats](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_purchase_stats.png?raw=true)
+
+### Enter Stats
+
+![Enter Stats](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_enter_stats.png?raw=true)
+
+### Stat boosts and swaps
+
+Depending on how you generated the stats, you may be offered the opportunity to boost or swap stats (or both). To do this, just click the stat button and it will open a dialog which gives you all valid options for that stats, and shows you available options for other stats.
+
+![Boost or Swap Stats dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_boost_swap_stats.png?raw=true)
+

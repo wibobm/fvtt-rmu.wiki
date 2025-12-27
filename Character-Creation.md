@@ -5,6 +5,10 @@ On this page:
   * Step 1: Choose your race, culture and profession
   * Step 2: Select summary characteristics
   * Step 3: Generate stats
+  * Step 4: Select culture skills
+  * Step 5: Select profession skills
+  * Step 6: Select knacks
+  * Step 7: Select combat training DP cost allocation
 * Creating creatures
 
 # Overview
@@ -82,3 +86,34 @@ Depending on how you generated the stats, you may be offered the opportunity to 
 
 ![Boost or Swap Stats dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_boost_swap_stats.png?raw=true)
 
+## Step 4: Select culture skills
+
+If the culture you selected offers options for some of the included skills, you can make the choices on the Culture Skills step of the checklist.
+
+![Character Creation Culture Ranks](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_culture.png?raw=true)
+
+Click the + sign to open the Add Culture Skill dialog and select the option you want until all ranks have been assigned (usually a maximum of 2 ranks per skill).
+
+![Character Creation Add Culture Skill](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_add_culture_skill.png?raw=true)
+
+Note that any skills that do not require choices are not show here, but are visible on the actor sheet once character creation is finished.
+
+## Step 5: Select profession skills
+
+Select 10 skills which will receive a bonus for each rank in the skill.
+
+![Character Creation Profession Skills](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_professional_skills.png?raw=true)
+
+## Step 6: Select knacks
+
+Select which profession skills will receive a knack bonus (the number of bonuses and the maximum that can be added to a single skill is determined by the power level).
+
+![Character Creation Knacks](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_knacks.png?raw=true)
+
+## Step 7: Select combat training DP cost allocation
+
+Select which combat training skill will get which DP cost. These choices cannot be changed after character creation.
+
+![Character Creation Combat Training Allocation](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_combat_training.png?raw=true)
+
+# Creating creatures

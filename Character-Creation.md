@@ -117,3 +117,5 @@ Select which combat training skill will get which DP cost. These choices cannot 
 ![Character Creation Combat Training Allocation](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/char_creation_combat_training.png?raw=true)
 
 # Creating creatures
+
+Until [Creature Law II](https://github.com/wibobm/fvtt-rmu/wiki/Official-Modules#creature-law-ii) is released and rules for creating creatures published, there is limited options for creating creatures as the fields in the creature sheet cannot be edited directly.

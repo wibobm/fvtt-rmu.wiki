@@ -6,6 +6,7 @@ On this page:
 * Requirements
 * Where to buy
 * How to install
+* FoundryVTT Tutorials
 * Where to get support
 * Introduction to Rolemaster Unified for FoundryVTT
 
@@ -14,7 +15,10 @@ On this page:
 **System requirements**: FoundryVTT v13 or higher
 
 ## Where to buy
-Rolemaster Unified (core system and official modules covering Spell Law, Creature Law and Treasure Law) can be purchased from [[link]]
+
+Rolemaster Unified (core system and official modules covering Spell Law, Creature Law and Treasure Law) can be purchased from [[link]].
+
+Information on how to activate Premium Content in FoundryVTT can be found here: [Foundry's Premium Content](https://foundryvtt.com/article/premium-content/).
 
 ## How to install
 
@@ -24,13 +28,17 @@ Rolemaster Unified (core system and official modules covering Spell Law, Creatur
 
 // Notes on installing official modules inside Foundry
 
-// And special notes for hosted services
+FoundryVTT offers a range of hosting options. More information hosting can be found on their [knowledge base](https://foundryvtt.com/article/hosting/).
 
-// Creating your first Rolemaster Unified world
+## FoundryVTT Tutorials
+
+* **For GMs**: FoundryVTT publish a two part tutorial for GMs on how to set up and use FoundryVTT on their website: [Tutorial Part 1](https://foundryvtt.com/article/tutorial/) and [Tutorial Part 2](https://foundryvtt.com/article/tutorial-two/).
+* **For Players**: They also publish an introduction guide for players: [Tutorial for Players](https://foundryvtt.com/article/player-orientation/).
 
 ## Where to get support
 
-Join the Official [Iron Crown Enterprises Discord](https://discord.gg/7fYkMHZ) where there is a dedicated #foundry channel .
+* **For support with FoundryVTT**: Check the [FoundryVTT Knowledge Base](https://foundryvtt.com/kb/) and join the [FoundryVTT Discord](https://discord.gg/foundryvtt)
+* **For support with the RMU system**: Join the Official [Iron Crown Enterprises Discord](https://discord.gg/7fYkMHZ) where there is a dedicated #foundry channel.
 
 ## Introduction to Rolemaster Unified for FoundryVTT
 

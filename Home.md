@@ -6,7 +6,7 @@ On this page:
 * Requirements
 * Where to buy
 * How to install
-* FoundryVTT Tutorials
+* FoundryVTT tutorials
 * Where to get support
 * Introduction to Rolemaster Unified for FoundryVTT
 
@@ -30,7 +30,7 @@ Information on how to activate Premium Content in FoundryVTT can be found here: 
 
 FoundryVTT offers a range of hosting options. More information hosting can be found on their [knowledge base](https://foundryvtt.com/article/hosting/).
 
-## FoundryVTT Tutorials
+## FoundryVTT tutorials
 
 * **For GMs**: FoundryVTT publish a two part tutorial for GMs on how to set up and use FoundryVTT on their website: [Tutorial Part 1](https://foundryvtt.com/article/tutorial/) and [Tutorial Part 2](https://foundryvtt.com/article/tutorial-two/).
 * **For Players**: They also publish an introduction guide for players: [Tutorial for Players](https://foundryvtt.com/article/player-orientation/).
@@ -61,7 +61,7 @@ Bring the full depth and gritty realism of Rolemaster Unified to your virtual ta
 * **Arms Law**: the highly acclaimed combat system. Complete rules for melee, ranged and spell combat, with new effective mechanics for battling large and small monsters. 39 attack tables for weapons, animal, monstrous and spell attacks. 15 critical strike tables – Acid, Cold, Electricity, Grapple, Heat, Holy, Impact, Krush, Puncture, Slash, Steam, Strikes, Subdual, Sweeps, and Unbalance – providing injuries with explicit effects and descriptions.
 * **Gamemaster Law**: Helpful guidance on running the game with rules for healing, social skills, fear, and morale as well as environmental hazards, poisons and diseases. Rules and guidance on creating races, cultures and professions using the fully balanced mechanics employed across Rolemaster Unified.
 
-### Official Expansion Modules
+### Official expansion modules
 
 #### Rolemaster Unified: Spell Law
 * Complete Spell Law ruleset available in Journals.

@@ -36,3 +36,27 @@ This step is mandatory. To cast a spell you must succeed in a Spell Casting Roll
 Click the button in the SCR column for the spell. If there are two buttons, the SCR roll is the first button. This will open the SCR dialog.
 
 ![SCR dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/spells_scr_dialog.png?raw=true)
+
+Complete any fields that are appropriate and click ok. It will then roll and show the result in the chat sidebar.
+
+![SCR result](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/spells_scr_result.png?raw=true)
+
+If Ernien fails their resistance roll against a target of 54 they are going to feel that!
+
+## Casting a Spell: The Spell Attack roll
+
+Some spells are attacks and in addition to a successful SCR roll must also make a normal attack roll, using the appropriate skill bonus (Directed Spells).
+
+![Spell attack](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/spells_attack.png?raw=true)
+
+If the SCR was successful you can now click the second button for the spell, which shows the OB bonus for the attack. This opens the Attack dialog.
+
+![Spell attack dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/spells_attack_roll.png?raw=true)
+
+Just like attacks described on the [[Arms]] tab, complete the attack fields that are appropriate and click Ok. This will roll the attack and any critical scored and send the result to the chat sidebar.
+
+![Spell attack result](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/spells_attack_attack_result.png?raw=true)
+
+If the attack hits and does damage it will have an "Apply Damage" button. Clicking this will apply the damage (hits and any critical results) to the target. This will then show on their [[Conditions and effects]] tab.
+
+![Spell attack damage shown on conditions tab](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/spells_attack_damage.png?raw=true)

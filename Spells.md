@@ -2,6 +2,7 @@ On this page:
 
 * Casting a Spell: The Spell Mastery roll (SM)
 * Casting a Spell: The Spell Casting Roll (SCR)
+* Casting a Spell: The Spell Attack roll
 
 If a character or creature can cast spells they will show on the Spells tab. On the left panel of the tab are the spell lists known, their ranks and the Spell Mastery modifier for that spell list. You can add spell lists with no ranks on the Skills tab, which can be useful for planning ahead or for magic rituals.
 
@@ -45,7 +46,7 @@ If Ernien fails their resistance roll against a target of 54 they are going to f
 
 ## Casting a Spell: The Spell Attack roll
 
-Some spells are attacks and in addition to a successful SCR roll must also make a normal attack roll, using the appropriate skill bonus (Directed Spells).
+Some spells are attacks and in addition to a successful SCR roll must also make a normal attack roll, using the appropriate skill bonus (Directed Spells). These spells have two buttons in their SCR column. The first if the SCR roll and the second is the attack roll.
 
 ![Spell attack](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/spells_attack.png?raw=true)
 
@@ -60,3 +61,5 @@ Just like attacks described on the [[Arms]] tab, complete the attack fields that
 If the attack hits and does damage it will have an "Apply Damage" button. Clicking this will apply the damage (hits and any critical results) to the target. This will then show on their [[Conditions and effects]] tab.
 
 ![Spell attack damage shown on conditions tab](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/spells_attack_damage.png?raw=true)
+
+In this example you can see that Bob lost 38 hitpoints (17 from the attack and 21 from the critical) and has a -50 stun applied. It's just not Bob's day today.

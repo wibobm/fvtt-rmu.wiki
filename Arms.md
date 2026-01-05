@@ -100,7 +100,7 @@ See the [[Spells]] page for making a Directed Spell attack. Other than the preli
 
 4. Once you are happy, return to the **Arms** tab. You will see the attack button is pulsing to show it is "armed" and ready to fire.
 
-![Area attack button in armed state](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_aoe_half_state.png?raw=true)
+![Area attack button in armed state](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_aoe_half_state.gif?raw=true)
 
 5. Clicking the button again will open the area attack modifier dialog. Fill in any details, asking the players or GM to confirm their state.
 

@@ -4,6 +4,8 @@ On this page:
 * Movement
 * Attacks
   * Making a melee or ranged attack
+    * Fumbles
+    * Breakages
   * Making an area effect attack
   * Making a directed spell attack
 * Defenses
@@ -51,6 +53,28 @@ The movement block shows how far you can move. If you are encumbered, it will gr
 7. Your opponent can see the full damage on their [[Conditions and effects]] tab.
 
 ![Actor sheet showing damage on Conditions tab](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_actor_damage.png?raw=true)
+
+#### Fumbles
+
+If you roll a fumble it will be shown in the chat card.
+
+![Fumble chat card](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_fumble.png?raw=true)
+
+Click the **Roll Fumble** button at the bottom of the chat card. The result of the fumble will be shown on the next chat card.
+
+![Fumble result](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_fumble_result.png?raw=true)
+
+If the fumble results in damage, click the **Apply Damage** button to transfer the damage to your character sheet.
+
+#### Breakages
+
+If you roll a natural 33 or 77 in an attack you must roll for Breakage. This will be included in any attack chat card result after the roll information and before any damage or critical information.
+
+![Breakage chat card](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_breakage.png?raw=true)
+
+Click the **Roll Breakage** button, and if damage is done, click the **Apply Damage** button to reduce the Strength of the weapon you used in the attack.
+
+![Breakage result](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_breakage_result.png?raw=true)
 
 ### Making an area effect attack
 

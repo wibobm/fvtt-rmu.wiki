@@ -4,7 +4,7 @@ On this page:
 * Movement
 * Attacks
   * Making a melee or ranged attack
-  * Making a area effect attack
+  * Making an area effect attack
   * Making a directed spell attack
 * Defenses
   * Set defenses
@@ -34,7 +34,25 @@ The movement block shows how far you can move. If you are encumbered, it will gr
 
 ![Targeting the Big Angry Bear](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_attack_button.png?raw=true)
 
-### Making a area effect attack
+4. It will then open the Attack dialog. Fill out any relevant values and ask the GM if there are any other modifiers to add to the OB roll.
+
+   **IMPORTANT: You must give time for your opponent to respond, and set their defenses on their own actor sheet.**
+
+![Attack dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_attack_dialog.png?raw=true)
+
+5. Once you have confirmed the defender is ready and asked the GM for any other modifiers, click Ok and it will roll the attack and any critical and send the result to the chat sidebar.
+
+![Attack result chat card](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_attack_result.png?raw=true)
+
+6. If you did damage or injuries, you can click the "Apply Damage" to transfer it to the opponent. Some injuries show as icons on the token, like stun or bleeding.
+
+![Token showing damage effects](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_token_damage.png?raw=true)
+
+7. Your opponent can see the full damage on their [[Conditions and effects]] tab.
+
+![Actor sheet showing damage on Conditions tab](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_actor_damage.png?raw=true)
+
+### Making an area effect attack
 
 
 ### Making a Directed Spell attack

@@ -110,8 +110,11 @@ See the [[Spells]] page for making a Directed Spell attack. Other than the preli
 
 ### Making an area Spell attack
 
-These follow the same process as innate area attacks but are found on the **Spells** tab.
+These follow the same process as innate area attacks but are found on the [[Spells]] tab.
 
 ## Defenses
 
-tbd
+* The **Armor** block is generated from any suits or pieces of armor you have equipped on the [[Inventory]] tab.
+* The **Shield** block shows the current shield equipped and how many blocks it has remaining.
+* The **Parry** block is coming soon. For now, any parry amount must be added to the other DB section and tracked manually (remembering to also reduce any OB by a similar amount when making the attack with the weapon).
+* The **Defense Bonus** block shows DB from Quickness, armor (quality/magic) and allows you to select which type of **Dodge** or **Block** you are using. These must be set before an attack roll is made against you for them to have any effect.

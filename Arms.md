@@ -78,6 +78,7 @@ Click the **Roll Breakage** button, and if damage is done, click the **Apply Dam
 
 ### Making an area effect attack
 
+tbd
 
 ### Making a Directed Spell attack
 
@@ -85,4 +86,4 @@ See the [[Spells]] page for making a Directed Spell attack. Other than the preli
 
 ## Defenses
 
-
+tbd

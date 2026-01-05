@@ -13,7 +13,7 @@ On this page:
 
 A character's or creature's attacks and defenses are all shown on their actor sheet on the **Arms** tab. The top half of the tab shows the movement block and available defenses. The bottom half shows all available attacks which could be natural attacks, innate attacks from talents, or from weapons available in the [[Inventory]] tab.
 
-![Arms tab](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arm_tab.png?raw=true)
+![Arms tab](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_tab.png?raw=true)
 
 If an attack is from a weapon in the inventory, you can equip and unequip it directly in the Arms tab by clicking the "Hand" icon in the first column. If a weapon is not equipped, or is not available (e.g., it is broken) then it will be greyed out.
 
@@ -32,7 +32,7 @@ The movement block shows how far you can move. If you are encumbered, it will gr
 2. Open your actor sheet on the **Arms** tab.
 3. Select the attack you want to make and click the **Attack** button in the **Total OB** column. This button shows the OB for the attack. If you hover over it, it will change to "ATTACK".
 
-![Targeting the Big Angry Bear](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arm_attack_button.png?raw=true)
+![Targeting the Big Angry Bear](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_attack_button.png?raw=true)
 
 ### Making a area effect attack
 

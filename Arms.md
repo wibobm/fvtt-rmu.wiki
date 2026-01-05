@@ -2,12 +2,14 @@ On this page:
 
 * The **Arms** tab
 * Movement
-* Attacks
+* Single target attacks
   * Making a melee or ranged attack
     * Fumbles
     * Breakages
-  * Making an area effect attack
   * Making a directed spell attack
+* Area attacks
+  * Making an area attack
+  * Making an area spell attack
 * Defenses
   * Set defenses
 
@@ -23,7 +25,7 @@ If an attack is from a weapon in the inventory, you can equip and unequip it dir
 
 The movement block shows how far you can move. If you are encumbered, it will grey out any pace you cannot reach. You can change the movement mode in the header (running, swimming, flying, etc.).
 
-## Attacks
+## Single target attacks
 
 ### Making a melee or ranged attack
 
@@ -76,13 +78,39 @@ Click the **Roll Breakage** button, and if damage is done, click the **Apply Dam
 
 ![Breakage result](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_breakage_result.png?raw=true)
 
-### Making an area effect attack
-
-tbd
-
 ### Making a Directed Spell attack
 
-See the [[Spells]] page for making a Directed Spell attack. Other than the preliminary SCR roll, the attack follows the same process as melee and ranged attacks. 
+See the [[Spells]] page for making a Directed Spell attack. Other than the preliminary SCR roll, the attack follows the same process as melee and ranged attacks.
+
+## Area Attacks
+
+### Making an area attack
+
+1. Some attacks, particularly innate attacks from talents, affect an area. Select the target you want to target as the "center". Then click the **Attack** button on the **Arms** tab.
+
+![Area attack](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_aoe_attack.png?raw=true)
+
+2. The system will try to optimize the location of the area to capture as many targets as possible, and also try to get them into on the center line (for line and cone attacks) or inside the area (for spherical attacks). It places a template showing what is covered and creates a chat card showing the targets and any size adjustments because of their location.
+
+![Area attack template](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_aoe_template.png?raw=true)
+
+3. You can move the template using the arrow buttons on the chat card.
+
+![Area attack template chat card](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_aoe_template_chat.png?raw=true)
+
+4. Once you are happy, return to the **Arms** tab. You will see the attack button is pulsing to show it is "armed" and ready to fire.
+
+![Area attack button in armed state](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_aoe_half_state.png?raw=true)
+
+5. Clicking the button again will open the area attack modifier dialog. Fill in any details, asking the players or GM to confirm their state.
+
+![Area attack modifier dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_aoe_attack_dialog.png?raw=true)
+
+6. Once you hit Ok, it will roll the attack and any criticals for each target and generate a normal attack chat card for each target with an **Apply Damage** button.
+
+### Making an area Spell attack
+
+These follow the same process as innate area attacks but are found on the **Spells** tab.
 
 ## Defenses
 

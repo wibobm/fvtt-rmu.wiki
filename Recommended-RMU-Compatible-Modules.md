@@ -7,6 +7,10 @@ Rolemaster Unified has been tested with the following modules, which are all com
 
 ## Argon Combat HUD for RMU
 
+An implementation of the [Argon - Combat HUD](https://foundryvtt.com/packages/enhancedcombathud) (by [TheRipper93](https://theripper93.com/) and [Mouse0270](https://github.com/mouse0270)) for the Rolemaster Unified (RMU) system. The Argon Combat HUD (CORE) module is required for this module to work.
+
+![Example of the Argon Combat HUD showing weapon attacks](https://github.com/Filroden/enhancedcombathud-rmu/blob/main/images/attacks.png?raw=true)
+
 * [Foundry link]()
 * [Github link](https://github.com/Filroden/enhancedcombathud-rmu)
 * [Discord]()

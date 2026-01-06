@@ -3,6 +3,7 @@ On this page:
 * Argon Combat HUD for RMU
 * Dice so Nice
 * JB2A (Jules & Ben's Animated Assets) (free and Patreon)
+* Polyglot
 
 Rolemaster Unified has been tested with the following modules, which are all compatible with the system and are highly recommended.
 
@@ -42,8 +43,18 @@ Animated assets for spells, tiles, tokens, melee and ranged attacks. Many of the
 
 ## Polyglot
 
-* [Foundry link]()
-* [Github link]()
+### Features:
+
+Chat: A language selection dropbox is available above the chat text box so you can select which language you want your character to speak in.
+When loading a world, only the last 100 messages are scrambled to avoid making load times insane on a big chat log.
+
+Journal: You can write text in a specific script and only players who speak that language will understand it. If they understand the language, hovering over the text will show the language's name.
+
+Custom Languages: You can add your own languages to Polyglot by inputting them into a module setting.
+
+* [Foundry link](https://foundryvtt.com/packages/polyglot)
+* [Github link](https://github.com/mclemente/fvtt-module-polyglot)
+* [Wiki](https://github.com/mclemente/fvtt-module-polyglot/wiki)
 
 ---
 

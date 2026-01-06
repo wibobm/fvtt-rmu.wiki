@@ -18,9 +18,9 @@
 * [[Character Creation]]
 * [[Item Creation]]
   * [[Equipment]]
-  * [[Races]]
   * [[Cultures]]
   * [[Professions]]
+  * [[Races]]
   * [[Spell Lists and Spells]]
 
 ### Playing

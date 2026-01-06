@@ -22,7 +22,7 @@ External links:
 
 * [Foundry link]
 * [Github link](https://github.com/Filroden/enhancedcombathud-rmu)
-* [Discord]
+* [Discord](https://discord.com/channels/737958249936060416/1458084955740442664)
 
 ---
 

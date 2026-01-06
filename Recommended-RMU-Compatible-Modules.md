@@ -4,6 +4,9 @@ On this page:
 * Dice so Nice
 * JB2A (Jules & Ben's Animated Assets) (free and Patreon)
 * Polyglot
+* PSFX (Peri's Sound FX) (free and Patreon)
+* RMU Complementary Skills Calculator
+* Visage
 
 Rolemaster Unified has been tested with the following modules, which are all compatible with the system and are highly recommended.
 
@@ -15,6 +18,8 @@ An implementation of the [Argon - Combat HUD](https://foundryvtt.com/packages/en
 
 ![Example of the Argon Combat HUD showing weapon attacks](https://github.com/Filroden/enhancedcombathud-rmu/blob/main/images/attacks.png?raw=true)
 
+External links:
+
 * [Foundry link]
 * [Github link](https://github.com/Filroden/enhancedcombathud-rmu)
 * [Discord]
@@ -25,6 +30,8 @@ An implementation of the [Argon - Combat HUD](https://foundryvtt.com/packages/en
 
 This module for Foundry VTT adds the ability to show a 3D dice simulation when a roll is made.
 
+External links:
+
 * [Foundry link](https://foundryvtt.com/packages/dice-so-nice)
 * [Gitlab link](https://gitlab.com/riccisi/foundryvtt-dice-so-nice)
 
@@ -33,6 +40,8 @@ This module for Foundry VTT adds the ability to show a 3D dice simulation when a
 ## JB2A (Jules & Ben's Animated Assets) (free and Patreon)
 
 Animated assets for spells, tiles, tokens, melee and ranged attacks. Many of these are pre-configured for Rolemaster Unified if enabled in **Game Settings**.
+
+External links:
 
 * [Website](https://jb2a.com/)
 * [Foundry link](https://foundryvtt.com/packages/JB2A_DnD5e)
@@ -52,6 +61,8 @@ Journal: You can write text in a specific script and only players who speak that
 
 Custom Languages: You can add your own languages to Polyglot by inputting them into a module setting.
 
+External links:
+
 * [Foundry link](https://foundryvtt.com/packages/polyglot)
 * [Github link](https://github.com/mclemente/fvtt-module-polyglot)
 * [Wiki](https://github.com/mclemente/fvtt-module-polyglot/wiki)
@@ -60,21 +71,39 @@ Custom Languages: You can add your own languages to Polyglot by inputting them i
 
 ## PSFX (Peri's Sound FX) (free and Patreon)
 
-[Foundry link](https://foundryvtt.com/packages/psfx)
-[Patreon link](https://www.patreon.com/c/PeriSFX/posts?vanity=PeriSFX)
-[Discord](https://discord.gg/p5MBHt4Hkv)
+PSFX is a free sound effect module for Foundry VTT. It contains a growing library of homemade, custom and JB2A animation-synchronised SFX audio files, in .ogg format. Many of these are pre-configured for Rolemaster Unified if enabled in **Game Settings**.
+
+External links:
+
+* [Foundry link](https://foundryvtt.com/packages/psfx)
+* [Patreon link](https://www.patreon.com/c/PeriSFX/posts?vanity=PeriSFX)
+* [Discord](https://discord.gg/p5MBHt4Hkv)
 
 ---
 
 ## RMU Complementary Skills Calculator
 
-[Foundry link]()
-[Github link]()
-[Discord]()
+This module provides Gamemasters with a quick and easy-to-use calculator to automate the RMU complementary skills rules. After selecting one or more tokens on the scene, the GM can click the new icon in the Token Controls palette to open a launcher window. This launcher presents two distinct options: "Boost Skill Check", which is used when multiple skills are combined to help a single roll, and "Calculate Group Task", which is used when a group works together to shorten the time needed for a task.
+
+![RMU Complementary Skills Calculator launcher](https://github.com/Filroden/rmu-complementary-skills/raw/main/images/launcher.png)
+
+External links:
+
+* [Foundry link]
+* [Github link](https://github.com/Filroden/rmu-complementary-skills)
+* [Discord]
 
 ---
 
 ## Visage
 
-[Foundry link]()
-[Github link]()
+Visage is the ultimate token management tool for Foundry VTT. It allows players and GMs to instantly switch a token's appearance, disposition, size, scale, orientation and Dynamic Token Ring configuration using a dedicated HUD. Use it in any game system to support dynamic gameplay without requiring time-consuming manual edits in the core Token Configuration window every change.
+
+![Visage Selector HUD showing Visages available and any active Masks](https://github.com/Filroden/visage/raw/main/images/v2/visage_selector_hud.png?raw=true)
+
+External links:
+
+* [Foundry link](https://foundryvtt.com/packages/visage)
+* [Github link](https://github.com/Filroden/visage)
+* [Wiki](https://github.com/Filroden/visage/wiki)
+* [Discord](https://discord.com/channels/737958249936060416/1432363310833205328)

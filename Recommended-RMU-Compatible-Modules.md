@@ -2,6 +2,7 @@ On this page:
 
 * Argon Combat HUD for RMU
 * Dice so Nice
+* Forgotten Adventures Tokens
 * JB2A (Jules & Ben's Animated Assets) (free and Patreon)
 * Polyglot
 * PSFX (Peri's Sound FX) (free and Patreon)
@@ -34,6 +35,21 @@ External links:
 
 * [Foundry link](https://foundryvtt.com/packages/dice-so-nice)
 * [Gitlab link](https://gitlab.com/riccisi/foundryvtt-dice-so-nice)
+
+---
+
+## Forgotten Adventures Tokens
+
+**Free Tokens Library**: Forgotten Adventures offer a varied selection of over 1300 unique topdown tokens that they’ve released over the years. In 4 main categories: Adventurers, Adversaries, Creatures and NPCs.
+
+**Premium Addons (Patreon Only)**: These are their premium expansion packs featuring 4+ color variants for each token as well as new unique tokens for each category.
+
+If you download either the free or premium tokens and store them in data folder, **Rolemaster Unified: Creature Law I** includes an editable preset file that maps many of these tokens (using a mix of free and premium art) to creatures in the Creature Law I compendium. Go to **Configure Settings** in the **Game Settings** sidebar, navigate to the Rolemaster Unified: Creature Law I section and enable the Token Art Presets. In the [Tokens] Forgotten Adventures, use the filepicker to select the top level folder where you extracted the tokens.
+
+![Game settings for RMU Creature Law I](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/creature_law_settings.png?raw=true)
+
+* [Website](https://www.forgotten-adventures.net/tokens-library/)
+* [Patreon](https://www.patreon.com/c/forgottenadventures/posts)
 
 ---
 

@@ -31,4 +31,4 @@ Some items can be **enchanted** with effects. More information is available on t
 
 In Foundry's Item sidebar click the **Create Item** button. A dialog will open allowing you to name the new item, select which template to use and (optionally) put the new item inside a folder in the sidebar once it is created.
 
-[Create item dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/items_create_new_item.png?raw=true)
+![Create item dialog](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/items_create_new_item.png?raw=true)

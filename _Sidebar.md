@@ -18,12 +18,6 @@
 * [[Character Creation]]
 * [[Item Creation]]
   * [[Equipment]]
-    * Ammo
-    * Armor
-    * Coins
-    * General equipment
-    * Weapons
-    * Magic items
   * [[Races]]
   * [[Cultures]]
   * [[Professions]]

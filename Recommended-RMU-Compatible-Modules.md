@@ -91,7 +91,7 @@ External links:
 
 * [Foundry link]
 * [Github link](https://github.com/Filroden/rmu-complementary-skills)
-* [Discord]
+* [Discord](https://discord.com/channels/737958249936060416/1458086067390517353)
 
 ---
 

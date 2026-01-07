@@ -43,4 +43,3 @@
 ### Other
 * [[APIs and Macros]]
 * [[FAQ]]
-* [[Tips]]

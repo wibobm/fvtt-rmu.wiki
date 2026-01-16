@@ -23,6 +23,11 @@ A. No. The FA Nexus module is a great way to browse the Forgotten Adventure's as
 **Q. How do I enter height and weight for a character instead of having the system roll it randomly?**\
 A. The GM can override the randomly generated values by typing over them in the character sheet.
 
+**Q. Can you just enter your own stats rather than going through the normal stat generation system?**\
+A. Yes. When you create a character you are offered three methods to generate stats: roll, purchase or enter stats. Check out [[Character Creation]] for more information.
+
 ***
+
+
 
 

@@ -26,6 +26,9 @@ A. The GM can override the randomly generated values by typing over them in the 
 **Q. Can you just enter your own stats rather than going through the normal stat generation system?**\
 A. Yes. When you create a character you are offered three methods to generate stats: roll, purchase or enter stats. Check out [[Character Creation]] for more information.
 
+**Q. What is the effect of marking skills are favorites?**\
+A. In the character sheet, none yet (but it's on the roadmap). However, if you use the Argon Combat HUD for RMU, then it allows you to filter skills to just your favorites.
+
 ***
 
 

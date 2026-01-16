@@ -3,3 +3,7 @@ A. You can switch languages by going to the **Game Settings** sidebar, click the
 
 ***
 
+**Q. Can I change how much DP characters get each level?**
+A. There isn't a way to change the DP available per level at the moment. As a temporary workaround, you could ask your players to add flaws during level up to the right value. Once they have finished levelling, the GM can use the Inspector tab to delete the flaws.
+
+***

@@ -18,7 +18,7 @@ A. No. The FA Nexus module is a great way to browse the Forgotten Adventure's as
 
 ***
 
-## Character sheets
+## Core Law: Character sheets
 
 **Q. How do I enter height and weight for a character instead of having the system roll it randomly?**\
 A. The GM can override the randomly generated values by typing over them in the character sheet.
@@ -28,6 +28,13 @@ A. Yes. When you create a character you are offered three methods to generate st
 
 **Q. What is the effect of marking skills are favorites?**\
 A. In the character sheet, none yet (but it's on the roadmap). However, if you use the Argon Combat HUD for RMU, then it allows you to filter skills to just your favorites.
+
+***
+
+## Creature Law I
+
+**Q. Can I drag generic goblins, orcs, etc out of Creature Law?**\
+A. Creature Law I compendium includes every creature that has a stat block in the book which can be dragged directly to the cnvas and is ready to use (the system even generates equipment that is mentioned in the creature stats/description). Playable races are not included in Creature Law I so you would need to create them like other playable races. Once Creature Law II is published, you will be able to create your own creatures.
 
 ***
 

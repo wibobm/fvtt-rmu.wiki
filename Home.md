@@ -16,17 +16,15 @@ On this page:
 
 ## Where to buy
 
-Rolemaster Unified (core system and official modules covering Spell Law, Creature Law and Treasure Law) can be purchased from [[link]].
+Rolemaster Unified (core system and official modules covering Spell Law, Creature Law and Treasure Law) can be purchased from [Iron Crown on FoundryVTT](https://foundryvtt.com/creators/iron-crown-enterprises/).
 
 Information on how to activate Premium Content in FoundryVTT can be found here: [Foundry's Premium Content](https://foundryvtt.com/article/premium-content/).
 
 ## How to install
 
-// Notes on linking DriveThru and Foundry Premium
+If your DTRPG email is the same as your FoundryVTT account the purchase will automatically link your FoudnryVTT account and permit you to install. If not you can use the activation code on FoundryVTT to enabled access.
 
-// Notes on installing system inside Foundry
-
-// Notes on installing official modules inside Foundry
+Once activated, you install the system and the modules in the normal way. Load up FoundryVTT, move to either the Game Systems tab or the Add-on Modules tab and choose install. Find the system/modules (I would suggest searching using "RMU" or "Rolemaster") and install. More help can be found in [Foundry's Tutorals](https://foundryvtt.com/article/tutorial/)
 
 FoundryVTT offers a range of hosting options. More information hosting can be found on their [knowledge base](https://foundryvtt.com/article/hosting/).
 

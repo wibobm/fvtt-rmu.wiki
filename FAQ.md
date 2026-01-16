@@ -1,22 +1,24 @@
+## Game settings
+
 **Q. How do I change the language used in the RMU system?**\
 A. You can switch languages by going to the **Game Settings** sidebar, click the **Configure Settings** button. In the Game Setting dialog, select **Core** on the sidebar and scroll down until you find **Language Preference**. RMU is available in English, French and Swedish. Only the RMU interface (actor sheets, items, chat cards, etc.) will switch languages. The journals have not been translated.
-
-***
 
 **Q. Can I change how much DP characters get each level?**\
 A. There isn't a way to change the DP available per level at the moment. As a temporary workaround, you could ask your players to add flaws during level up to the right value. Once they have finished levelling, the GM can use the Inspector tab to delete the flaws.
 
 ***
 
+## Modules
+
 **Q. What modules do you recommend?**\
 A. Check out this page of the wiki for our reommended modules and their links: [[Recommended RMU Compatible Modules]].
-
-***
 
 **Q. Do I need to use FA Nexus to be able to use the Forgotten Adventure's topdown token integration feature with Creature Law I?**\
 A. No. The FA Nexus module is a great way to browse the Forgotten Adventure's assets while in game, but it is much easier to download the topdown tokens from their website, extract them into your game's data folder and then, in the Creature Law settings, point it to the new folder.
 
 ***
+
+## Character sheets
 
 **Q. How do I enter height and weight for a character instead of having the system roll it randomly?**\
 A. The GM can override the randomly generated values by typing over them in the character sheet.

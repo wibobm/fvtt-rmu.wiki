@@ -53,6 +53,8 @@ External links:
 * [Website](https://www.forgotten-adventures.net/tokens-library/)
 * [Patreon](https://www.patreon.com/c/forgottenadventures/posts)
 
+![Setup](https://github.com/wibobm/fvtt-rmu/blob/main/assets/videos/fa-enable-demo-sm.mp4)
+
 ---
 
 ## JB2A (Jules & Ben's Animated Assets) (free and Patreon)

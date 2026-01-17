@@ -9,7 +9,7 @@ All equipment, armor, weapons, and ammo have an "Enchantments" tab. Spells can b
 
 ![Encahntment tab on equipment containing spells](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/enchantments_tab.png?raw=true)
 
-If the effect of a spell enchantment has been automated with the RMU system it will show a "sparkle" icon before its name in both the spell list and on the Enchantments tab.
+If the effect of a spell enchantment has been automated with the RMU system it will show a "sparkle" icon before its name in both the spell list and on the Enchantments tab. Some echantments can also be customised, such as the Crit Negation effect in the image above, which has a drop down to select "Any" or specific critical types. Multiple copies of the same spell can be added if you want to add more than one effect of the same type.
 
 ![Spell List showing spells whose enchantment effects are automated](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/enchantments_sparkle.png?raw=true)
 

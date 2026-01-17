@@ -56,8 +56,6 @@ External links:
 * [Patreon](https://www.patreon.com/c/forgottenadventures/posts)
 
 
-
-
 ---
 
 ## JB2A (Jules & Ben's Animated Assets) (free and Patreon)

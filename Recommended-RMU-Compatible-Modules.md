@@ -48,12 +48,14 @@ If you download either the free or premium tokens and store them in data folder,
 
 ![Game settings for RMU Creature Law I](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/creature_law_settings.png?raw=true)
 
+https://github.com/user-attachments/assets/9491de42-2e67-4a22-9007-132147707766
+
 External links:
 
 * [Website](https://www.forgotten-adventures.net/tokens-library/)
 * [Patreon](https://www.patreon.com/c/forgottenadventures/posts)
 
-https://github.com/user-attachments/assets/9491de42-2e67-4a22-9007-132147707766
+
 
 
 ---

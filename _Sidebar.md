@@ -18,6 +18,7 @@
 * [[Character Creation]]
 * [[Item Creation]]
   * [[Equipment]]
+  * [[Enchantments]]
   * [[Cultures]]
   * [[Professions]]
   * [[Races]]

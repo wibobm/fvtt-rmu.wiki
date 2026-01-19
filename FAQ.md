@@ -1,3 +1,10 @@
+## General
+
+**Q. Where can I find update notes for RMU and its modules?**\
+A. You can find them in this repository under Releases: [Update notes](https://github.com/wibobm/fvtt-rmu/releases).
+
+***
+
 ## Game settings
 
 **Q. How do I change the language used in the RMU system?**\

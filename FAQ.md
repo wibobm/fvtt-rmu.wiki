@@ -38,6 +38,16 @@ A. In the character sheet, none yet (but it's on the roadmap). However, if you u
 
 ***
 
+## Spell Law I
+
+**Q. How do I add a spell list to a character?**\
+A. Spell lists are added on the Skills tab of the Character sheet, by adding the relevant Base, Open, Closed or Restricted Spell List skill.
+
+**Q. Is it possible to give characters different or additional closed or base lists? I imagine a Cleric of a Storm God that has access to Light Law for example.**\
+A. Import the Spell List from the Spell Law compendium then give it a different name, change its list type (base, open, closed), its realm and profession (if a base list). To change the profession just drag the Profession "item" from either the compendium or from your Items sidebar is you have imported it or created your own.
+
+***
+
 ## Creature Law I
 
 **Q. Can I drag generic goblins, orcs, etc out of Creature Law?**\

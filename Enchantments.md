@@ -21,6 +21,12 @@ The Effects table shows the source of the effect (the item's name), the enchantm
 
 ![Conditions tab showing effects table](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/enchantments_effect_table.png?raw=true)
 
+## Making a Magic Ring Video
+
+https://github.com/user-attachments/assets/7010a5c9-4f51-49ac-9d20-9ed7205c2d7d
+
 ## Enchantment automation
 
 Not all enchantment spells have been automated but more will be automated over time, so it is worthwhile still adding spells to the item, even if they have no direct affect today. This includes features like adding castable spells to items, etc.
+
+

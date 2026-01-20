@@ -1,3 +1,10 @@
+On this page:
+
+* Rolemaster Unified Game Settings
+  * [Campaign Language](#campaign-language)
+  * [Customize Theme](#customize-theme)
+  * [Other settings](#other-settings)
+
 # Rolemaster Unified Game Settings
 
 The RMU system has many settings and options. Find them in Foundry's "Game Settings" sidebar, under "Configure Settings" and then select the "Rolemaster Unified (RMU) + Core Law" entry in the index.

@@ -1,6 +1,6 @@
 On this page:
 
-* Rolemaster Unified Game Settings
+* [Rolemaster Unified Game Settings](#rolemaster-unified-game-settings)
   * [Campaign Language](#campaign-language)
   * [Customize Theme](#customize-theme)
   * [Other settings](#other-settings)

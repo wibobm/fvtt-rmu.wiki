@@ -1,10 +1,10 @@
 On this page:
 
-* Spell Law
-* Treasure Law
-* Creature Law I
-* Creature Law II
-* RMU Shadow World Races, Cultures and Talents and Languages
+* [Spell Law](#spell-law)
+* [Treasure Law](#treasure-law)
+* [Creature Law I](#creature-law-i)
+* [Creature Law II](#creature-law-ii)
+* [RMU Shadow World Races, Cultures and Talents and Languages](#rmu-shadow-world-races-cultures-and-talents-and-languages)
 
 Just like playing at the table, Rolemaster Unified works best when all official modules are available. It is possible to run games using only the system (and Core Law), particularly more narrative driven games or games involving only Arms professions.
 

@@ -57,7 +57,7 @@ Note that Sequencer keys can take multiple values if you want the effect to be r
 Both JB2A and PSFX require the Sequencer module to be installed. If you install either JB2A or PSFX inside Foundry, it will prompt you to also install Sequencer.
 
 # Other Compatible Modules
-Most system-agnostic modules should work with Rolemaster Unified.
+Most system-agnostic modules should work with Rolemaster Unified. See this page for more recommendations: [[Recommended RMU Compatible Modules]]
 
 The following modules have been tested and are known to work with the RMU system:
 * Dice So Nice!

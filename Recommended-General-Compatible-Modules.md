@@ -1,7 +1,7 @@
 On this page:
 
 * [Forgotten Adventures Topdown Tokens](#forgotten-adventures-topdown-tokens)
-* [JB2A (Jules & Ben's Animated Assets) and PSFX (Peri's Sound Effects)](#jb2a-jules-bens-animated-assets-and-psfx-peris-sound-effects)
+* [JB2A (Jules & Ben's Animated Assets) and PSFX (Peri's Sound Effects)](#jb2a-jules--bens-animated-assets-and-psfx-peris-sound-effects)
 * [Dependencies](#dependencies)
   * [Sequencer](#sequencer)
 * [Other Compatible Modules](#other-compatible-modules)

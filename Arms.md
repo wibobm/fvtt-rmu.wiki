@@ -1,16 +1,16 @@
 On this page:
 
-* The **Arms** tab
-* Movement
-* Single target attacks
+* [The **Arms** tab](#the-arms-tab)
+* [Movement](#movement)
+* [Single target attacks](#single-target-attacks)
   * Making a melee or ranged attack
     * Fumbles
     * Breakages
   * Making a directed spell attack
-* Area attacks
+* [Area attacks](#area-attacks)
   * Making an area attack
   * Making an area spell attack
-* Defenses
+* [Defenses](#defenses)
   * Set defenses
 
 ## The **Arms** tab
@@ -38,7 +38,7 @@ The movement block shows how far you can move. If you are encumbered, it will gr
 
 ![Targeting the Big Angry Bear](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/arms_attack_button.png?raw=true)
 
-4. It will then open the Attack dialog. Fill out any relevant values and ask the GM if there are any other modifiers to add to the OB roll.
+4. It will then open the Attack dialog. Fill out any relevant values and ask the GM if there are any other modifiers to add to the OB roll. Note that the system will try to pre-populate as many fields as it can: range interval, size modifiers, positional modifiers and higher ground based on the positions of the token, their facing and their canvas height difference.
 
    **IMPORTANT: You must give time for your opponent to respond, and set their defenses on their own actor sheet.**
 

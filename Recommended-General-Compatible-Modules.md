@@ -4,8 +4,7 @@ On this page:
 * [JB2A (Jules & Ben's Animated Assets) and PSFX (Peri's Sound Effects)](#jb2a-jules-bens-animated-assets-and-psfx-peris-sound-effects)
 * [Dependencies](#dependencies)
   * [Sequencer](#sequencer)
-* [Other Compatible Modules](#other-cmpatible-modules)
-  * [Dice So Nice!](#dice-so-nice)
+* [Other Compatible Modules](#other-compatible-modules)
 
 The following have been tested with Rolemaster Unified. The RMU system will recognize they are enabled and will use them if they are activated.
 

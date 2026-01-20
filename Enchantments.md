@@ -1,8 +1,8 @@
 On this page:
 
-* [Enchanting items](https://github.com/wibobm/fvtt-rmu/wiki/Enchantments#enchanting-items)
-* Video: Making a magic ring
-* Enchantment automation
+* [Enchanting items](#enchanting-items)
+* [Video: Making a magic ring](#video-making-a-magic-ring)
+* [Enchantment automation](enchanting-automation)
 
 ## Enchanting items
 

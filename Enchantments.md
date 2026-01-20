@@ -2,7 +2,7 @@ On this page:
 
 * [Enchanting items](#enchanting-items)
 * [Video: Making a magic ring](#video-making-a-magic-ring)
-* [Enchantment automation](enchanting-automation)
+* [Enchantment automation](#enchantment-automation)
 
 ## Enchanting items
 

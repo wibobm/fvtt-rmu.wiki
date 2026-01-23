@@ -4,7 +4,7 @@ On this page:
 * [Dice so Nice](#dice-so-nice)
 * [Forgotten Adventures Tokens](#forgotten-adventures-tokens)
 * [JB2A (Jules & Ben's Animated Assets) (free and Patreon)](#jb2a-jules--bens-animated-assets-free-and-patreon)
-* [Polyglot](#polygot)
+* [Polyglot](#polyglot)
 * [PSFX (Peri's Sound FX) (free and Patreon)](#psfx-peris-sound-fx-free-and-patreon)
 * [RMU Complementary Skills Calculator](#rmu-complementary-skills-calculator)
 * [Visage](#visage)

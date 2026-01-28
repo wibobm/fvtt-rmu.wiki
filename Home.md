@@ -22,7 +22,7 @@ Information on how to activate Premium Content in FoundryVTT can be found here: 
 
 ## How to install
 
-If your DTRPG email is the same as your FoundryVTT account the purchase will automatically link your FoudnryVTT account and permit you to install. If not you can use the activation code on FoundryVTT to enabled access.
+If your DTRPG email is the same as your FoundryVTT account the purchase will automatically link your FoundryVTT account and permit you to install. If not you can use the activation code on FoundryVTT to enabled access.
 
 Once activated, you install the system and the modules in the normal way. Load up FoundryVTT, move to either the Game Systems tab or the Add-on Modules tab and choose install. Find the system/modules (I would suggest searching using "RMU" or "Rolemaster") and install. More help can be found in [Foundry's Tutorals](https://foundryvtt.com/article/tutorial/)
 

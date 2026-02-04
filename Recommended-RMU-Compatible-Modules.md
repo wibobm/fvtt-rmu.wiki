@@ -6,6 +6,7 @@ On this page:
 * [JB2A (Jules & Ben's Animated Assets) (free and Patreon)](#jb2a-jules--bens-animated-assets-free-and-patreon)
 * [Polyglot](#polyglot)
 * [PSFX (Peri's Sound FX) (free and Patreon)](#psfx-peris-sound-fx-free-and-patreon)
+* [RMU Combat Zones](#rmu-combat-zones)
 * [RMU Complementary Skills Calculator](#rmu-complementary-skills-calculator)
 * [Visage](#visage)
 
@@ -99,6 +100,20 @@ External links:
 * [Foundry link](https://foundryvtt.com/packages/psfx)
 * [Patreon link](https://www.patreon.com/c/PeriSFX/posts?vanity=PeriSFX)
 * [Discord](https://discord.gg/p5MBHt4Hkv)
+
+---
+
+## RMU Combat Zones
+
+RMU Combat Zones is a lightweight visualisation module for the Rolemaster Unified (RMU) system. It automatically renders combat facings (Front, Flank, Rear) and weapon reach arcs directly on the canvas, helping GMs and players make tactical decisions at a glance.
+
+![RMU Combat Zones](https://github.com/Filroden/rmu-combat-zones/raw/main/assets/screenshots/RMU_combat_zones.png)
+
+External links:
+
+* [Foundry link]{https://foundryvtt.com/packages/rmu-combat-zones}
+* [Github link](https://github.com/Filroden/rmu-combat-zones)
+* [Discord](https://discord.com/channels/737958249936060416/1468620756677034076/1468620764151283744)
 
 ---
 

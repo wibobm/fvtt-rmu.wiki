@@ -111,7 +111,7 @@ RMU Combat Zones is a lightweight visualisation module for the Rolemaster Unif
 
 External links:
 
-* [Foundry link]{https://foundryvtt.com/packages/rmu-combat-zones}
+* [Foundry link](https://foundryvtt.com/packages/rmu-combat-zones)
 * [Github link](https://github.com/Filroden/rmu-combat-zones)
 * [Discord](https://discord.com/channels/737958249936060416/1468620756677034076/1468620764151283744)
 
@@ -125,7 +125,7 @@ This module provides Gamemasters with a quick and easy-to-use calculator to auto
 
 External links:
 
-* [Foundry link]{https://foundryvtt.com/packages/rmu-complementary-skills}
+* [Foundry link](https://foundryvtt.com/packages/rmu-complementary-skills)
 * [Github link](https://github.com/Filroden/rmu-complementary-skills)
 * [Discord](https://discord.com/channels/737958249936060416/1458086067390517353)
 

@@ -8,6 +8,7 @@ On this page:
 * [PSFX (Peri's Sound FX) (free and Patreon)](#psfx-peris-sound-fx-free-and-patreon)
 * [RMU Combat Zones](#rmu-combat-zones)
 * [RMU Complementary Skills Calculator](#rmu-complementary-skills-calculator)
+* [RMU Movement Range Finder](#rmu-movement-range-finder)
 * [Visage](#visage)
 
 Rolemaster Unified has been tested with the following modules, which are all compatible with the system and are highly recommended.
@@ -127,6 +128,24 @@ External links:
 
 * [Foundry link](https://foundryvtt.com/packages/rmu-complementary-skills)
 * [Github link](https://github.com/Filroden/rmu-complementary-skills)
+* [Discord](https://discord.com/channels/737958249936060416/1458086067390517353)
+
+---
+
+## RMU Movement Range Finder
+
+RMU Movement Range Finder is a tactical aid for the Rolemaster Unified (RMU) system. It calculates and visualises how far a token can move based on their Base Movement Rate and the cost of the grid, taking into account walls and movement paces (Walk, Run, Sprint, etc.).
+
+Rolemaster Unified does not currently have official rules for grid-based movement, so this module calculates the exact distance between grid centres and shows any remaining movement in the outermost grid squares to stay as true to the Rules As Written when using a grid-based map.
+
+It features an "Anchor & Scout" system that allows players to move their token to "peek" around corners without losing track of their original movement starting point.
+
+![Anchor and Scout system](https://github.com/Filroden/rmu-movement-range-finder/blob/main/assets/screenshots/anchor_and_scout.gif)
+
+External links:
+
+* [Foundry link](https://foundryvtt.com/packages/rmu-movement-range-finder)
+* [Github link](https://github.com/Filroden/rmu-movement-range-finder)
 * [Discord](https://discord.com/channels/737958249936060416/1458086067390517353)
 
 ---

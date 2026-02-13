@@ -9,6 +9,7 @@ On this page:
 * [RMU Combat Zones](#rmu-combat-zones)
 * [RMU Complementary Skills Calculator](#rmu-complementary-skills-calculator)
 * [RMU Movement Range Finder](#rmu-movement-range-finder)
+* [RMU Character Sheet Exporter](#rmu-character-sheet-export)
 * [Visage](#visage)
 
 Rolemaster Unified has been tested with the following modules, which are all compatible with the system and are highly recommended.
@@ -147,6 +148,16 @@ External links:
 * [Foundry link](https://foundryvtt.com/packages/rmu-movement-range-finder)
 * [Github link](https://github.com/Filroden/rmu-movement-range-finder)
 * [Discord](https://discord.com/channels/737958249936060416/1458086067390517353)
+
+---
+
+## RMU Character Sheet Exporter
+
+RMU Character Sheet Exporter enables several customized options in an interactive print preview of a character or creature that can be downloaded and printed.
+
+* [Foundry Link](https://foundryvtt.com/packages/rmu-character-sheet-exporter)
+* [Github link](https://github.com/Filroden/rmu-character-sheet-exporter)
+* [Discord](https://discord.com/channels/737958249936060416/1470848063575949526)
 
 ---
 

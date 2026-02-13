@@ -155,6 +155,8 @@ External links:
 
 RMU Character Sheet Exporter enables several customized options in an interactive print preview of a character or creature that can be downloaded and printed.
 
+![RMU Character Sheet Exporter preview](https://raw.githubusercontent.com/Filroden/rmu-character-sheet-exporter/refs/heads/main/screenshots/sheet_preview.png)
+
 * [Foundry Link](https://foundryvtt.com/packages/rmu-character-sheet-exporter)
 * [Github link](https://github.com/Filroden/rmu-character-sheet-exporter)
 * [Discord](https://discord.com/channels/737958249936060416/1470848063575949526)

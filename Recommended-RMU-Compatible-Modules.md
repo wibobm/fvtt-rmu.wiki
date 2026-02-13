@@ -9,7 +9,7 @@ On this page:
 * [RMU Combat Zones](#rmu-combat-zones)
 * [RMU Complementary Skills Calculator](#rmu-complementary-skills-calculator)
 * [RMU Movement Range Finder](#rmu-movement-range-finder)
-* [RMU Character Sheet Exporter](#rmu-character-sheet-export)
+* [RMU Character Sheet Exporter](#rmu-character-sheet-exporter)
 * [Visage](#visage)
 
 Rolemaster Unified has been tested with the following modules, which are all compatible with the system and are highly recommended.

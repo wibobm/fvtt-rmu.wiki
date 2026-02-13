@@ -6,10 +6,10 @@ On this page:
 * [JB2A (Jules & Ben's Animated Assets) (free and Patreon)](#jb2a-jules--bens-animated-assets-free-and-patreon)
 * [Polyglot](#polyglot)
 * [PSFX (Peri's Sound FX) (free and Patreon)](#psfx-peris-sound-fx-free-and-patreon)
+* [RMU Character Sheet Exporter](#rmu-character-sheet-exporter)
 * [RMU Combat Zones](#rmu-combat-zones)
 * [RMU Complementary Skills Calculator](#rmu-complementary-skills-calculator)
 * [RMU Movement Range Finder](#rmu-movement-range-finder)
-* [RMU Character Sheet Exporter](#rmu-character-sheet-exporter)
 * [Visage](#visage)
 
 Rolemaster Unified has been tested with the following modules, which are all compatible with the system and are highly recommended.
@@ -105,6 +105,18 @@ External links:
 
 ---
 
+## RMU Character Sheet Exporter
+
+RMU Character Sheet Exporter enables several customized options in an interactive print preview of a character or creature that can be downloaded and printed.
+
+![RMU Character Sheet Exporter preview](https://github.com/Filroden/rmu-character-sheet-exporter/blob/main/screenshots/sheet_preview.png)
+
+* [Foundry Link](https://foundryvtt.com/packages/rmu-character-sheet-exporter)
+* [Github link](https://github.com/Filroden/rmu-character-sheet-exporter)
+* [Discord](https://discord.com/channels/737958249936060416/1470848063575949526)
+
+---
+
 ## RMU Combat Zones
 
 RMU Combat Zones is a lightweight visualisation module for the Rolemaster Unified (RMU) system. It automatically renders combat facings (Front, Flank, Rear) and weapon reach arcs directly on the canvas, helping GMs and players make tactical decisions at a glance.
@@ -148,18 +160,6 @@ External links:
 * [Foundry link](https://foundryvtt.com/packages/rmu-movement-range-finder)
 * [Github link](https://github.com/Filroden/rmu-movement-range-finder)
 * [Discord](https://discord.com/channels/737958249936060416/1458086067390517353)
-
----
-
-## RMU Character Sheet Exporter
-
-RMU Character Sheet Exporter enables several customized options in an interactive print preview of a character or creature that can be downloaded and printed.
-
-![RMU Character Sheet Exporter preview](https://raw.githubusercontent.com/Filroden/rmu-character-sheet-exporter/refs/heads/main/screenshots/sheet_preview.png)
-
-* [Foundry Link](https://foundryvtt.com/packages/rmu-character-sheet-exporter)
-* [Github link](https://github.com/Filroden/rmu-character-sheet-exporter)
-* [Discord](https://discord.com/channels/737958249936060416/1470848063575949526)
 
 ---
 

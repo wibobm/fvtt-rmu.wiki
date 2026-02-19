@@ -3,6 +3,7 @@ On this page:
 * [Argon Combat HUD for RMU](#argon-combat-hud-for-rmu)
 * [Dice so Nice](#dice-so-nice)
 * [Forgotten Adventures Tokens](#forgotten-adventures-tokens)
+* [Item Piles](#item-piles)
 * [JB2A (Jules & Ben's Animated Assets) (free and Patreon)](#jb2a-jules--bens-animated-assets-free-and-patreon)
 * [Polyglot](#polyglot)
 * [PSFX (Peri's Sound FX) (free and Patreon)](#psfx-peris-sound-fx-free-and-patreon)
@@ -58,6 +59,18 @@ External links:
 * [Website](https://www.forgotten-adventures.net/tokens-library/)
 * [Patreon](https://www.patreon.com/c/forgottenadventures/posts)
 
+---
+
+## Item Piles
+
+Have you ever wished you could represent items in your scenes? A pile of items, something to interact with - or perhaps chests whose appearance changes depending on what happens to it, whether it's open, closed, full, or empty. Do you want an easy way to split loot between players? Do you want easy to use merchants with great UIs?
+
+Then you need Item Piles!
+
+External Links:
+* [Foundry link](https://foundryvtt.com/packages/item-piles)
+* [Github link](https://github.com/fantasycalendar/FoundryVTT-ItemPiles)
+* [Wiki](https://fantasycomputer.works/FoundryVTT-ItemPiles/#/)
 
 ---
 

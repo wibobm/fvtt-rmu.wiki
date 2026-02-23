@@ -1,3 +1,5 @@
+## Custom Spell Lists
+
 ### Base Lists 
 To add a Profession to a base list simply drag the Profession onto the Spell-List sheet to set both the realm(s) and Profession
 expected for the Base List.

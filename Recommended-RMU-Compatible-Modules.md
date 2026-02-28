@@ -180,7 +180,7 @@ External links:
 
 Visage is the ultimate token management tool for Foundry VTT. It allows players and GMs to instantly switch a token's appearance, disposition, size, scale, orientation and Dynamic Token Ring configuration using a dedicated HUD. Use it in any game system to support dynamic gameplay without requiring time-consuming manual edits in the core Token Configuration window every change.
 
-![Visage Selector HUD showing Visages available and any active Masks](https://github.com/Filroden/visage/raw/main/images/v2/visage_selector_hud.png?raw=true)
+![Visage Selector HUD showing Visages available and any active Masks](https://github.com/Filroden/visage/raw/main/images/visage_selector_layout.png)
 
 External links:
 

@@ -10,6 +10,7 @@ On this page:
 * [RMU Character Sheet Exporter](#rmu-character-sheet-exporter)
 * [RMU Combat Zones](#rmu-combat-zones)
 * [RMU Complementary Skills Calculator](#rmu-complementary-skills-calculator)
+* [RMU Lighting and Vision](#rmu-lighting-and-vision)
 * [RMU Movement Range Finder](#rmu-movement-range-finder)
 * [Visage](#visage)
 
@@ -155,6 +156,28 @@ External links:
 * [Foundry link](https://foundryvtt.com/packages/rmu-complementary-skills)
 * [Github link](https://github.com/Filroden/rmu-complementary-skills)
 * [Discord](https://discord.com/channels/737958249936060416/1458086067390517353)
+
+---
+
+## RMU Lighting and Vision
+
+The RMU Lighting and Vision module implements the rules for lighting and visibility in Rolemaster Unified Core Law and applies vision talents to tokens. It features:
+
+* **True RMU Light Degradation:** Calculates the exact light tier (`Bright`, `Uneven`, `Dim`, `Shadowy`, `Dark`, `Extremely Dark`, `Pitch Black`) based on the distance from the light source (10', 30', 100', 300', 1000' and 3000' thresholds).
+* **Native Talent Parsing:** Automatically reads the RMU Actor document upon token creation to determine if a character possesses advanced vision talents or detection senses, applying the correct Foundry settings instantly.
+* **Magical Light Configuration:** Allows GMs to flag light sources as magical (or as `Utter`), with a global setting to determine whether magical light degrades over distance or illuminates only within its full radius equally.
+* **Instant Chat Output:** Press `Shift + L` while targeting a token or hovering the mouse on the canvas to immediately post a chat card displaying both the "Sight Required" and "Sight Helpful" penalties for that position, accounting for all active vision modes.
+* **Diagnostic GM Heatmap:** Press `Alt + L` (GM only) to display a greyscale heatmap. This reveals the mathematical boundaries of RMU light tiers, magical light & darkness, and `Utterlight`/`Utterdark`, with an on-screen legend.
+
+### Diagnostic GM Heatmap
+
+![Diagnostic GM Heatmap](https://github.com/Filroden/rmu-lighting-vision/blob/main/screenshots/heatmap.png)
+
+External links:
+
+* [Foundry link](https://foundryvtt.com/packages/rmu-lighting-vision)
+* [Github link](https://github.com/Filroden/rmu-lighting-vision)
+* [Discord](https://discord.com/channels/737958249936060416/1483165756169519105/1483165759877283963)
 
 ---
 

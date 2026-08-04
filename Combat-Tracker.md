@@ -6,7 +6,7 @@ When you create a new combat encounter you are given the option to select, for e
 ## Action Tracking
 After initiative is Rolled you see the *Action Tracking* card for the combatants you control. On your turn, you can select the action(s) for your character, and the number of actions selectable is determined by the Action Phases per Round being used by the GM and your Action Points usually 4 AP.
 
-![Action Tracking](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/action_tracking.png?raw=true)
+<img width="800" alt="action_tracking" src="https://github.com/user-attachments/assets/3dac0daf-8ad3-4bcd-a065-b9d94e572c2a" />
 
 Selecting the action is completed by left clicking on the first empty chip slot, which will open
 the action menu, where you can further select an action category and then a subsequent action. On subsequent turns you can shift-click on an unspent AP continue the current action or when the turn advances any unspent AP will be automatically allocated to the in-progress action.

@@ -18,11 +18,13 @@ action can be rolled, as well as any penalty that exsits for using less than opt
 
 <img width="300"  alt="ready-action" src="https://github.com/user-attachments/assets/e8c12920-70df-4267-98b6-fa9b9b1b5db3" />
 
-### Hold Action
+### Holding Actions
 If an action is fully paid (usually 4AP), you have the option to **hold** that action so it can be used as an instaneous action on following turn or Round. This is done by clicking on the green ready button and
 selecting "Hold" [will also automatically add the hold status if you end your turn without completing the
 maneuver]. This will then add a concentration hold action, and the action can then be triggered by rolling the
 maneuver (i.e. attack, or spell etc), which will then remove the concentration held action. This concentration action works like any other, doubling the AP cost of any actions performed while concentrating. The held action can be removed at any time if you no longer wish to hold the action, by clicking on the held concentration chip and then selecting "Cancel Hold".
+
+<img width="800"  alt="hold_actions" src="https://github.com/user-attachments/assets/6785d560-65d1-4646-9783-17a81e227360" />
 
 ### Combat Tracker: Game Settings
 * **Minimum Combat Zone** In some campaigns it's desirable to allow adjacent grids to engage in melee even when actors might be small, tiny or minuscule. This option allows you to expand the minimum combat zone of any actor on a scene.

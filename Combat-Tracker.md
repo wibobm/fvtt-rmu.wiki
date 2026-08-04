@@ -26,6 +26,32 @@ maneuver (i.e. attack, or spell etc), which will then remove the concentration h
 
 <img width="800"  alt="hold_actions" src="https://github.com/user-attachments/assets/6785d560-65d1-4646-9783-17a81e227360" />
 
+### Concentration
+Concentration is tracked on your card. Single concentration doubles AP costs and double concentrations
+quadruples AP costs. The second concentration requires a successful Mental Focus manoeuvre or both
+concentration acitons are lost (not automated but combat card will hint). Movement while concentrating is
+limited to ½ BMR under single concentration and move limited to creep pace if double concentration is being
+used.
+
+### Stagger
+
+### Dodge & Block Election
+
+### Parry
+
+### Shield Block
+
+### Adrenal Maneuvers Automated
+
+### Kata
+
+### Drop Pone / Stand Up
+
+### Spell Preparation
+
+### Talents
+
+
 ### Combat Tracker: Game Settings
 * **Minimum Combat Zone** In some campaigns it's desirable to allow adjacent grids to engage in melee even when actors might be small, tiny or minuscule. This option allows you to expand the minimum combat zone of any actor on a scene.
 * **Open Rounds** This optional setting when enabled allows combatants to carry over in-progress actions into a new round.

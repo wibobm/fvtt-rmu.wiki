@@ -40,7 +40,8 @@
 * [[Combat Tracker]]
 * [[Resting]]
 * [[Levelling Up]]
-* [[Movement]]
+* [[Combat Tracker]]
+  * [[Movement]]
 
 ### Other
 * [[APIs and Macros]]

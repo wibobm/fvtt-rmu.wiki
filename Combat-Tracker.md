@@ -11,6 +11,8 @@ After initiative is Rolled you see the *Action Tracking* card for the combatants
 Selecting the action is completed by left clicking on the first empty chip slot, which will open
 the action menu, where you can further select an action category and then a subsequent action. On subsequent turns you can shift-click on an unspent AP continue the current action or when the turn advances any unspent AP will be automatically allocated to the in-progress action.
 
+### Competing Actions
+
 Once sufficient APs have been used on an action, a Ready prompt will appear which will highlight that the
 action can be rolled, as well as any penalty that exsits for using less than optimal AP. This example shows what **Melee** ready would look like at 4 AP, 3 AP and 2 AP
 

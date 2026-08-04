@@ -1,7 +1,10 @@
-### Combat Tracker
+## Combat Tracker
 When you create a new combat encounter you are given the option to select, for each combat, the number of phases per round (1 Faster, 2 or 4 Tactical). The more phases per round the more fluid and tactical the combat becomes.
 
 ![Combat Tracker showing option to select number of phases per round](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/combat_tracker.png?raw=true)
+
+### Action Tracking
+After initiative is Rolled you see the *Action Tracking* card for the combatants you control. On your turn, you can select the action(s) for your character, and the number of actions selectable is determined by the Action Phases per Round being used by the GM and your Action Points usually 4 AP.
 
 ![Action Tracking](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/action_tracking.png?raw=true)
 

@@ -38,10 +38,11 @@
 * [[Inventory]]
 * [[Talents]]
 * [[Combat Tracker]]
+  * [[Movement]]
 * [[Resting]]
 * [[Levelling Up]]
-* [[Combat Tracker]]
-  * [[Movement]]
+
+
 
 ### Other
 * [[APIs and Macros]]

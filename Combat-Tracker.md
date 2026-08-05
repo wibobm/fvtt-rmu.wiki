@@ -102,6 +102,14 @@ conditions tab.
 <img width="400"  alt="adrenal_roll" src="https://github.com/user-attachments/assets/05df37e8-0028-44ca-8242-26e890c48f42" />
 
 ### Kata
+Multi-attack Katas are tracked swing by swing. The kata attack action is added, the same as with a normal
+melee attack action, but when the attacks are rolled the tracker will show the count down for each attack being
+completed and the attack roll card will automatically apply the multi-attack penalty. The 1st attack of a Kata will
+show the count down on the number of attacks. When all attacks have been rolled the completed end
+marker on the action will appear (check).
+
+<img width="600"  alt="kata" src="https://github.com/user-attachments/assets/50d99e6a-28c7-4f00-8444-e5d2e75789fe" />
+
 
 ### Drop Pone / Stand Up
 

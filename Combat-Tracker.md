@@ -117,7 +117,10 @@ Once you start spell preparation you will be under [Concentration](#Concentratio
 * **Quickdraw** and  **Quickload** talents impact AP cost in Combat Tracker, and the quick draw/quick load actions will
 apear in the free action section.
 
-### Combat Tracker: Game Settings
+### Game Settings
+
+These Game Settings directly impact Combat and should be reviewed for a campaign.
+
 * **Minimum Combat Zone** In some campaigns it's desirable to allow adjacent grids to engage in melee even when actors might be small, tiny or minuscule. This option allows you to expand the minimum combat zone of any actor on a scene.
 * **Open Rounds** This optional setting when enabled allows combatants to carry over in-progress actions into a new round.
 * **Optional Roll Initiative on new Roiund** Enable this if you prefer to reroll iniative on the start of each new round.

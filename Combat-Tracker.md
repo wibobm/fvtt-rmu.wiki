@@ -92,6 +92,11 @@ highlighted with the green ready indicator.
 
 <img width="200"  alt="roll_adrenal" src="https://github.com/user-attachments/assets/f3d9d92a-7ce0-4cbe-8d22-fd7bb80d420b" />
 
+You can then roll the adrenal skill(s) as with any other skill and if successful, the manoeuvre chat card will
+have an apply button to allocate the effect to the character. This will then appear on the bottom of the
+conditions tab.
+
+<img width="400"  alt="adrenal_roll" src="https://github.com/user-attachments/assets/05df37e8-0028-44ca-8242-26e890c48f42" />
 
 ### Kata
 

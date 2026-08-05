@@ -1,4 +1,6 @@
 
+<img width="400"  alt="move_phase" src="https://github.com/user-attachments/assets/74e1f65b-426e-4af3-b477-9a08fca530e9" />
+
 ### Charging
 
 Charging attack size modifier is determined by the **total distance travelled** not the current pace of movement.

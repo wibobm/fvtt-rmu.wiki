@@ -69,8 +69,30 @@ required to utilise the parry against another opponent.
 
 
 ### Shield Block
+Shield block can be actioned via the combat tracker or the character sheet (Arms tab). Shield blocks are counted
+per attack, not per opponent, so if a single opponent has multiple attacks, a separate shield block
+has to be used against each attack. If a shield block is ready to use, a white shield symbol will appear on the
+tracker, with further shield block allocation greyed slightly after the first. Once the first shield block has been
+used, the shield symbol will flash to indicate that a shield manoeuvre is required to be able to utilise the next
+shield block against the next attack. A failed manoeuvre will consume a block slot.
 
-### Adrenal Maneuvers Automated
+### Adrenal Maneuvers
+
+Adrenal Maneuvres are now supported, with preparation requiring [Concentration](#Concentration), round-by-round duration tracking, and chat notifications to apply benefits. At the start of a round, adrenal preparation(s) can be selected in the **Other** action category of the AP menu, and each will then add an adrenal preparation concentration chip. Up to 2 adrenal preperations can be done in a single round, requiring double concentration when the second one is allocated (requires a Mental Focus
+manoeuvre each round to maintain, which if failed means both concentration actions are lost).
+
+* Adrenal Speed - additional AP to spend in a round or loss of AP on absolute failure.
+* Adrenal Strength
+* Adrenal Defense - reduces cost of Dodge elections or prevents Dodge altogether on absolute failure
+* Adrenal Focus
+
+<img width="400"  alt="adrenals" src="https://github.com/user-attachments/assets/2b082933-34e2-40ba-b17d-25efe0534c02" />
+
+When 4 AP of action is accumulated during spanning Adrenal Prep concentration the Combat Tracker will notify you to roll the adrenal skill(s),
+highlighted with the green ready indicator.
+
+<img width="200"  alt="roll_adrenal" src="https://github.com/user-attachments/assets/f3d9d92a-7ce0-4cbe-8d22-fd7bb80d420b" />
+
 
 ### Kata
 

@@ -129,7 +129,7 @@ you won't get any credit for being under Spell Preparation Concentration in the 
 
 * **Additional Limb Pairs** talent is used to limit equipped weapons and how many attacks can be made with Kata.
 * **Quickdraw** and  **Quickload** talents impact AP cost in Combat Tracker, and the quick draw/quick load actions will
-apear in the free action section.
+appear in the free action section.
 
 ### Game Settings
 

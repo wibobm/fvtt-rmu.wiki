@@ -57,14 +57,15 @@ Parry is now automated and can be actioned via the combat tracker or the charact
 parry amount can be allocated at any time before the character rolls for the attack, as long as at least 1 AP
 has been spent on the attack. You can click on the parry chip to view the parry history for the current round.
 
-<img width="400" alt="parry" src="https://github.com/user-attachments/assets/c585a82f-e7a3-4571-b727-7dc3327b9ead" />
+
+<img width="400" alt="parry" src="https://github.com/user-attachments/assets/69d12e23-d0fa-474e-9ecc-d1aa80b71567" />
 
 Any allocated parry amount counts towards all attacks from a single opponent, but can be split between
 different opponents if required, but a parry manoeuvre roll is required each time the parry is to be used beyond
 the first opponent. This manoeuvre can be initiated by clicking on the parry chip which will be flashing if a roll is
 required to utilise the parry against another opponent.
 
-<img width="400" alt="parry_roll" src="https://github.com/user-attachments/assets/5a4b12b0-7bcb-493c-9563-8af0cef4cba4" />
+<img width="400" alt="parry_roll" src="https://github.com/user-attachments/assets/6a719855-9e2a-420a-8fd9-651f4a350c30" />
 
 
 ### Shield Block

@@ -37,7 +37,7 @@ used.
 2. 1 Concentration - 1/2 BMR, All AP costs for actions cost x2
 3. 2 Concentration - 1/2 BMR, All AP costs for actions cost x4, movement restricted to Creep Pace, Must make Mental Focus roll every round to maintain.
 
-<img width="400" alt="movement_c" src="https://github.com/user-attachments/assets/f9b54bec-84ca-4365-9feb-8e15f0c1ca7d" />
+<img width="400" alt="movement_c" src="https://github.com/user-attachments/assets/5ad67526-2b91-4e83-94db-333b71dd3063" />
 
 ### Stagger
 If a combatant suffers a staggered effect, this will automatically be displayed on the tracker as a

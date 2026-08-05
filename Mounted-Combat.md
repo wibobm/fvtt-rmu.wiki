@@ -1,6 +1,6 @@
 ## Mounted Combat
 
-In order to mount a token the combat zone of the actor and the mount must overlap and if the actor is in combat then AP must be allocated to mount or dismount a token. The Token Hud will have a Mount or a Dismount button.
+In order to mount a token the combat zone of the actor and the mount must overlap. If the actor is in combat then AP must be allocated to mount or dismount a token. The Token Hud will have a Mount or a Dismount button.
 
 If more than 1 mount overlaps with the actor's combat zone a dialog will appear allowing you to select which mount you will ride.
 

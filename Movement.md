@@ -15,6 +15,7 @@ well as the -75 pace penalty from the run pace movement while acting).
 
 <img width="400"  alt="charge_1" src="https://github.com/user-attachments/assets/9eef9b02-c758-4f5c-9b25-c22b7c420398" />
 
+<img width="400" alt="charge_size_mod" src="https://github.com/user-attachments/assets/ee5855a1-6458-4c79-a2fe-47847630b4d4" />
 
 
 ### Credits

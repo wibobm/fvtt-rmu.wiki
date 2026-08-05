@@ -1,3 +1,8 @@
+Movement tracking is automated for combatabts in Combat Tracker. 
+
+### Dedicated Movement
+
+### Moving while Acting
 
 <img width="400"  alt="move_phase" src="https://github.com/user-attachments/assets/74e1f65b-426e-4af3-b477-9a08fca530e9" />
 

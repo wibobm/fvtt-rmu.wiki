@@ -39,12 +39,33 @@ used.
 
 <img width="400" alt="movement_c" src="https://github.com/user-attachments/assets/f9b54bec-84ca-4365-9feb-8e15f0c1ca7d" />
 
-
 ### Stagger
+If a combatant suffers a staggered effect, this will automatically be displayed on the tracker as a
+staggered chip which will indicate that they have lost the current AP for that phase, so will be unable to add an
+action chip. Any previous APs spent on the current action are not lost and the action can be continued in the
+following phase IF they can still Act. Staggered on the 4th phase with no more AP to spend and you are 3 AP into Melee you lose your melee attack unless you are in Open Rounds.
+
+<img width="200" alt="stagger" src="https://github.com/user-attachments/assets/ca772fbd-de2d-4b84-9882-f8ed29471fae" />
+
 
 ### Dodge & Block Election
+You can change your defensive stance for dodge or block freely on or before you have spent your 1st AP in a
+round. After that the GM can edit your AP elections.
 
 ### Parry
+Parry is now automated and can be actioned via the combat tracker or the character sheet (Arms tab). The
+parry amount can be allocated at any time before the character rolls for the attack, as long as at least 1 AP
+has been spent on the attack. You can click on the parry chip to view the parry history for the current round.
+
+<img width="400" alt="parry" src="https://github.com/user-attachments/assets/c585a82f-e7a3-4571-b727-7dc3327b9ead" />
+
+Any allocated parry amount counts towards all attacks from a single opponent, but can be split between
+different opponents if required, but a parry manoeuvre roll is required each time the parry is to be used beyond
+the first opponent. This manoeuvre can be initiated by clicking on the parry chip which will be flashing if a roll is
+required to utilise the parry against another opponent.
+
+<img width="400" alt="parry_roll" src="https://github.com/user-attachments/assets/5a4b12b0-7bcb-493c-9563-8af0cef4cba4" />
+
 
 ### Shield Block
 

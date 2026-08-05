@@ -39,6 +39,7 @@
 * [[Talents]]
 * [[Combat Tracker]]
   * [[Movement]]
+  * [[Mounted Combat]]
 * [[Resting]]
 * [[Levelling Up]]
 

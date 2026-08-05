@@ -40,10 +40,13 @@ used.
 <img width="400" alt="movement_c" src="https://github.com/user-attachments/assets/5ad67526-2b91-4e83-94db-333b71dd3063" />
 
 ### Stagger
-If a combatant suffers a staggered effect, this will automatically be displayed on the tracker as a
-staggered chip which will indicate that they have lost the current AP for that phase, so will be unable to add an
-action chip. Any previous APs spent on the current action are not lost and the action can be continued in the
-following phase IF they can still Act. Staggered on the 4th phase with no more AP to spend and you are 3 AP into Melee you lose your melee attack unless you are in Open Rounds.
+
+If a combatant suffers a staggered effect, the next AP the character has to spend will be consumed by this effect. This will be indicated in the tracker as as staggered chip which will indicate that they have lost that AP and may not Act unless they have additional AP to spend on that phase. 
+
+Any previous APs spent on the current action are not lost and the action can be continued in the
+following phase IF they can still Act. 
+
+Example: _Staggered on the 4th phase with no more AP to spend with 3 AP already allocated into Melee will cause you to lose your melee attack unless you are in Open Rounds._
 
 <img width="200" alt="stagger" src="https://github.com/user-attachments/assets/ca772fbd-de2d-4b84-9882-f8ed29471fae" />
 

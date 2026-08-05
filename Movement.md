@@ -13,5 +13,9 @@ combatant used a run pace while attacking for the last 3 phases, the faster pace
 charge bonus would be +2 size (but the attack will have a -25 penalty for using only 3 APs on the attack, as
 well as the -75 pace penalty from the run pace movement while acting).
 
+<img width="400"  alt="charge_1" src="https://github.com/user-attachments/assets/9eef9b02-c758-4f5c-9b25-c22b7c420398" />
+
+
+
 ### Credits
 Significant content on this page was contributed by flpster.

@@ -67,7 +67,6 @@ required to utilise the parry against another opponent.
 
 <img width="400" alt="parry_roll" src="https://github.com/user-attachments/assets/6a719855-9e2a-420a-8fd9-651f4a350c30" />
 
-
 ### Shield Block
 Shield block can be actioned via the combat tracker or the character sheet (Arms tab). Shield blocks are counted
 per attack, not per opponent, so if a single opponent has multiple attacks, a separate shield block
@@ -86,7 +85,7 @@ manoeuvre each round to maintain, which if failed means both concentration actio
 * Adrenal Defense - reduces cost of Dodge elections or prevents Dodge altogether on absolute failure
 * Adrenal Focus
 
-<img width="400"  alt="adrenals" src="https://github.com/user-attachments/assets/2b082933-34e2-40ba-b17d-25efe0534c02" />
+<img width="400" alt="adrenals" src="https://github.com/user-attachments/assets/9e6b25ad-24af-4dce-8326-7df2d8951b6d" />
 
 When 4 AP of action is accumulated during spanning Adrenal Prep concentration the Combat Tracker will notify you to roll the adrenal skill(s),
 highlighted with the green ready indicator.

@@ -119,6 +119,12 @@ The **drop prone** and **stand up** actions are automated, so if either action i
 
 Once you start spell preparation you will be under [Concentration](#Concentration).  
 
+While your preparing your spell you don't spend AP on the Spell Cast itself. You stay under Spell Preparation
+[Concentration](#Concentration) until you have accrue 1 or 2 rounds worth of preparation, then you begin your spell casting. The
+1st AP you spend on "Spell Cast" will stop the Spell Preparation so you don't have to end it manually. If you
+spend 1 AP on Spell Cast before being under a complete 1 round (4 AP) of Spell Preparation Concentration
+you won't get any credit for being under Spell Preparation Concentration in the spell casting dialog.
+
 ### Talents
 
 * **Additional Limb Pairs** talent is used to limit equipped weapons and how many attacks can be made with Kata.

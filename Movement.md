@@ -1,0 +1,17 @@
+
+### Charging
+
+Charging attack size modifier is determined by the **total distance travelled** not the current pace of movement.
+
+The movement tracking system will automatically update the manoeuvre roll windows with any movement
+penalty accrued over the round and if a jog pace or faster has been used in any phase during the round, a
+Charging size-adjustment check box will be pre-filled in the roll window. The size bonus will depend on the
+Charge size pace, so jog/run is +1 size and sprint is +2 size. Movement types can be mixed within the same round.
+
+Example: If a single Movement action was used in the first phase to move at a sprint pace, and then the
+combatant used a run pace while attacking for the last 3 phases, the faster pace used would be sprint, so the
+charge bonus would be +2 size (but the attack will have a -25 penalty for using only 3 APs on the attack, as
+well as the -75 pace penalty from the run pace movement while acting).
+
+### Credits
+Significant content on this page was contributed by flpster.

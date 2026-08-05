@@ -28,10 +28,17 @@ maneuver (i.e. attack, or spell etc), which will then remove the concentration h
 
 ### Concentration
 Concentration is tracked on your card. Single concentration doubles AP costs and double concentrations
-quadruples AP costs. The second concentration requires a successful Mental Focus manoeuvre or both
+quadruples AP costs and restricts movement to Creep. The second concentration requires a successful Mental Focus manoeuvre or both
 concentration acitons are lost (not automated but combat card will hint). Movement while concentrating is
 limited to ½ BMR under single concentration and move limited to creep pace if double concentration is being
 used.
+
+1. No Concentration
+2. 1 Concentration - 1/2 BMR, All AP costs for actions cost x2
+3. 2 Concentration - 1/2 BMR, All AP costs for actions cost x4, movement restricted to Creep Pace, Must make Mental Focus roll every round to maintain.
+
+<img width="400" alt="movement_c" src="https://github.com/user-attachments/assets/f9b54bec-84ca-4365-9feb-8e15f0c1ca7d" />
+
 
 ### Stagger
 
@@ -47,10 +54,17 @@ used.
 
 ### Drop Pone / Stand Up
 
+The **drop prone** and **stand up** actions are automated, so if either action is selected, the prone condition will be checked/unchecked in the conditions tab of the character sheet when the action is completed.
+
 ### Spell Preparation
+
+Once you start spell preparation you will be under [Concentration](#Concentration).  
 
 ### Talents
 
+* **Additional Limb Pairs** talent is used to limit equipped weapons and how many attacks can be made with Kata.
+* **Quickdraw** and  **Quickload** talents impact AP cost in Combat Tracker, and the quick draw/quick load actions will
+apear in the free action section.
 
 ### Combat Tracker: Game Settings
 * **Minimum Combat Zone** In some campaigns it's desirable to allow adjacent grids to engage in melee even when actors might be small, tiny or minuscule. This option allows you to expand the minimum combat zone of any actor on a scene.

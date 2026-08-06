@@ -29,6 +29,10 @@ well as the -75 pace penalty from the run pace movement while acting).
 
 <img width="400" alt="charge_size_mod" src="https://github.com/user-attachments/assets/ee5855a1-6458-4c79-a2fe-47847630b4d4" />
 
+In the example below the Pace is Sprint but the current pace penalty is based on Run because of **Acting While Moving** and the penalty is offset by Footwork.
+
+<img width="200" alt="pace_penalty" src="https://github.com/user-attachments/assets/12af15f3-c44b-4fe2-921e-628970825977" />
+
 
 ### Credits
 Significant content on this page was contributed by flpster.

@@ -2,6 +2,8 @@
 
 Movement tracking is automated for combatants in Combat Tracker. Movement can be done with a dedicated movement or while completing another action.
 
+If you make a mistake you can undo movement by selecting your token and pressing CTRL-Z. Each CTRL-Z will undo 1 waypoint of movement back to the start of the phase.
+
 ### Dedicated Movement (Moving by AP)
 AP spent on movement can be compeleted without any Pace Penalty. Allocating AP on dedicated movement unlocks higher movement rates.
 

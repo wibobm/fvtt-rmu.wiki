@@ -7,11 +7,13 @@ On this page:
 * [JB2A (Jules & Ben's Animated Assets) (free and Patreon)](#jb2a-jules--bens-animated-assets-free-and-patreon)
 * [Polyglot](#polyglot)
 * [PSFX (Peri's Sound FX) (free and Patreon)](#psfx-peris-sound-fx-free-and-patreon)
-* [RMU Character Sheet Exporter](#rmu-character-sheet-exporter)
-* [RMU Combat Zones](#rmu-combat-zones)
-* [RMU Complementary Skills Calculator](#rmu-complementary-skills-calculator)
-* [RMU Lighting and Vision](#rmu-lighting-and-vision)
-* [RMU Movement Range Finder](#rmu-movement-range-finder)
+* [Filroden's Modules](https://filroden.com/)
+  * [RMU Character Sheet Exporter](#rmu-character-sheet-exporter)
+  * [RMU Combat Zones](#rmu-combat-zones)
+  * [RMU Complementary Skills Calculator](#rmu-complementary-skills-calculator)
+  * [RMU Lighting and Vision](#rmu-lighting-and-vision)
+  * [RMU Movement Range Finder](#rmu-movement-range-finder)
+  * Many more on https://filroden.com/
 * [Visage](#visage)
 
 Rolemaster Unified has been tested with the following modules, which are all compatible with the system and are highly recommended.

@@ -38,7 +38,7 @@
 * [[Inventory]]
 * [[Talents]]
 * [[Combat Tracker]]
-  * [[Movement]]
+  * [[Combat Movement]]
   * [[Mounted Combat]]
 * [[Resting]]
 * [[Levelling Up]]

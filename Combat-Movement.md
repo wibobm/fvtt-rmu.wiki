@@ -11,6 +11,12 @@ that was not done using dedicated movement AP during the span of that action.
 
 <img width="200"  alt="move_phase" src="https://github.com/user-attachments/assets/74e1f65b-426e-4af3-b477-9a08fca530e9" />
 
+
+**Note:** 
+* If you are using Fast rounds or have more than 1 AP to spend on your turn. Make sure to move as you allocate each AP as necessary.  The token drag movement is tied to the current AP action as either **Dedicated Movement** or **Acting While Moving**. Example: In faster rounds (4 AP per phase) if you were to allocate 2 AP to dedicated movement (no pace penalty on either of those AP) and then allocate 2 AP to melee and then move (during either of those AP) you will trigger a pace penalty because you moved while acting.  It's very important to move purposefully on the AP you spent so you don't trigger a pace penalty.
+* On the 1st Phase you can move before allocating an AP. It will assume you are **Acting While Moving** but if you place a dedicated movement chip it will consume that pre-AP movement as Dedicated Movement and you will be able to drag the token any remaining distance afforded by dedicated movement.
+
+
 ### Charging
 
 Charging attack size modifier is determined by the **total distance travelled** not the current pace of movement.

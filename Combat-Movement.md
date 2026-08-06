@@ -1,11 +1,11 @@
-## Movement Tracking
+## Combat Movement
 
-Movement tracking is automated for combatants in Combat Tracker. 
+Movement tracking is automated for combatants in Combat Tracker. Movement can be done with a dedicated movement or while completing another action.
 
-### Dedicated Movement
+### Dedicated Movement (No Pace Penalty)
 AP spent on movement can be compeleted without any Pace Penalty. Allocating AP on dedicated movement unlocks higher movement rates.
 
-### Moving while Acting
+### Moving while Acting (Pace Penalty)
 Moving while allocating AP to a non-movement action will trigger a pace penalty.  The penalty is the max pace the actor moved
 that was not done using dedicated movement AP during the span of that action.
 

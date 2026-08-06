@@ -14,6 +14,7 @@ On this page:
   * [RMU Lighting and Vision](#rmu-lighting-and-vision)
   * [RMU Movement Range Finder](#rmu-movement-range-finder)
   * [Visage](#visage)
+  * [World Map Builder](https://filroden.com/modules/filroden-s-world-map-builder)
   * Many more on https://filroden.com/
 
 Rolemaster Unified has been tested with the following modules, which are all compatible with the system and are highly recommended.

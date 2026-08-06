@@ -13,8 +13,8 @@ On this page:
   * [RMU Complementary Skills Calculator](#rmu-complementary-skills-calculator)
   * [RMU Lighting and Vision](#rmu-lighting-and-vision)
   * [RMU Movement Range Finder](#rmu-movement-range-finder)
+  * [Visage](#visage)
   * Many more on https://filroden.com/
-* [Visage](#visage)
 
 Rolemaster Unified has been tested with the following modules, which are all compatible with the system and are highly recommended.
 

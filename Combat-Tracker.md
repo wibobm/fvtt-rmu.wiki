@@ -5,6 +5,8 @@
 
 The 1st Phase of each round each combatant should elect their defensive stance per the Rules. This is important because partial dodge or block require concentration and this impacts the pace of movement for each combatant. The combat tracker does not have a true Initiative Phase. It's assumed the GM will remind everyone on a new round to adjust their defensive stance and declare 1 AP of melee which is permitted in Faster Rounds (2 or 4 Phase).
 
+## Combat Encounter
+
 When you create a new combat encounter you are given the option to select, for each combat, the number of phases per round (1 Faster, 2 or 4 Tactical). The more phases per round the more fluid and tactical the combat becomes.
 
 ![Combat Tracker showing option to select number of phases per round](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/combat_tracker.png?raw=true)

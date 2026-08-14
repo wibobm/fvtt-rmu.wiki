@@ -1,6 +1,24 @@
-## Combat Movement
+# Combat Movement
 
-Movement tracking is automated for combatants in Combat Tracker. Movement can be done with a dedicated movement or while completing another action.
+Combat Movement has 3 modes for linking token movement with the action point economy. The mode used can be decided for each Combat Encounter exactly like the Phases Per Round election.
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/4f0700fe-a084-4dd2-a1f5-3876ed09666d" />
+
+* Tactical - Enjoy the full Rolemaster experience. Each Movement and AP are paired together for precise and automated pace penalties. In tactical rounds (4 phase rounds) this method feels very natural.
+* Fast - Tokens can be dragged beyond pace limit. Drag movement is not tightly coupled to AP allocation. Pace penalties are based off a total distance moved in the round. Each AP dedicated to movement will discount a full x1 BMR off of the distance traveled. This improves speed of play. Expect to do some in the moment rulings or manual adjustments to modifiers. This strategy when used with faster rounds feels very natural. It's basically the method employed when playing in real life together and using fast rounds (on your turn do your full action).
+* None - No assumptions. All movement and modifiers are manual judgement calls. The drag information will show a simple round based pace for the actor.
+
+## General 
+
+* You can move your token on a scene by dragging them and setting waypoints ( press F while dragging ) to mark change in direction during that movement segement.
+* If you make a mistake select your token and press CTRL-Z. Each CTRL-Z will undo 1 waypoint of movement back to the start of the phase.
+
+### Cycle Movement
+Press ( tab ) while token is in drag mode to cycle through movement modes.  
+1. Default movement mode is just token movement based on selected movement talent.
+2. Teleport is the 2nd movement mode. Teleport does not change pace or consume movement distance so it will not limit how far a token can be dragged. This is available to users with Trusted Player priveldges and above.
+
+### Tactical 
 
 If you make a mistake you can undo movement by selecting your token and pressing CTRL-Z. Each CTRL-Z will undo 1 waypoint of movement back to the start of the phase.
 

@@ -1,4 +1,10 @@
 # Combat Tracker
+
+
+## Initiative Phase (Read)
+
+The 1st Phase of each round each combatant should elect their defensive stance per the Rules. This is important because partial dodge or block require concentration and this impacts the pace of movement for each combatant. The combat tracker does not have a true Initiative Phase. It's assumed the GM will remind everyone on a new round to adjust their defensive stance and declare 1 AP of melee which is permitted in Faster Rounds (2 or 4 Phase).
+
 When you create a new combat encounter you are given the option to select, for each combat, the number of phases per round (1 Faster, 2 or 4 Tactical). The more phases per round the more fluid and tactical the combat becomes.
 
 ![Combat Tracker showing option to select number of phases per round](https://github.com/wibobm/fvtt-rmu/blob/main/assets/screenshots/combat_tracker.png?raw=true)
@@ -10,10 +16,6 @@ After initiative is Rolled you see the *Action Tracking* card for the combatants
 
 Selecting the action is completed by left clicking on the first empty chip slot, which will open
 the action menu, where you can further select an action category and then a subsequent action. On subsequent turns you can shift-click on an unspent AP continue the current action or when the turn advances any unspent AP will be automatically allocated to the in-progress action.
-
-### Initiative Phase 
-
-The 1st Phase of each round each combatant should elect their defensive stance per the Rules. This is important because partial dodge or block require concentration and this impacts the pace of movement for each combatant. The combat tracker does not have a true Initiative Phase. It's assumed the GM will remind everyone on a new round to adjust their defensive stance and declare 1 AP of melee which is permitted in Faster Rounds (2 or 4 Phase).
 
 
 ### Competing Actions

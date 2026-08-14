@@ -40,6 +40,10 @@ well as the -75 pace penalty from the run pace movement while acting).
 
 ## Tactical 
 
+In Tactical mode each token drag movement is limited to the distance they can move on that AP based on all conditions Prone, Concentration, Encumbrance, etc.  Each segment is tightly coupled with each AP spend.
+
+This mode is intended to be full Rules as Written and is best paired with Tactical Rounds (4 phase).
+
 ### Dedicated Movement (Moving by AP)
 AP spent on movement can be completed without any Pace Penalty. Allocating AP on dedicated movement unlocks higher movement rates.
 
@@ -57,6 +61,13 @@ In the example below the Pace is Sprint but the current pace penalty is based on
 
 <img width="200" alt="pace_penalty" src="https://github.com/user-attachments/assets/12af15f3-c44b-4fe2-921e-628970825977" />
 
+## Fast 
+
+Fast does not pair AP allocation to token drag movement. This gives up some precision afforded by accounting for each drag motion and AP spend pair but improves the ergonomics of faster round game play.  
+
+* Pace Penalty is determined by total distance moved in a round when an action is performed.
+* Each dedicated AP spent on movement provides x1 BMR credit off the total distance when computing the Pace Penalty. This is because the system in this mode is not enforcing tactical pairing of movement per AP.
+* This mode can be taken advantage of by moving before performing actions that require Concentration for example. A single concentration doubles the cost of AP and therefore cuts your BMR in 1/2. A double concentration limits BMR to 1/4 BMR. 
 
 ### Credits
 Significant content on this page was contributed by flpster.

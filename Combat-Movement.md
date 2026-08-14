@@ -40,7 +40,7 @@ well as the -75 pace penalty from the run pace movement while acting).
 
 ## Tactical 
 
-In Tactical mode each token drag movement is limited to the distance they can move on that AP based on all conditions Prone, Concentration, Encumbrance, etc.  Each segment is tightly coupled with each AP spend.
+In Tactical mode each token drag movement is limited to the distance an actor can move on that AP based on all conditions Prone, Concentration, Encumbrance, etc.  Each segment is tightly coupled with each AP spend.
 
 This mode is intended to be full Rules as Written and is best paired with Tactical Rounds (4 phase).
 

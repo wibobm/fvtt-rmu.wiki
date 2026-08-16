@@ -13,6 +13,7 @@ Combat Movement has 3 modes for linking token movement with the action point eco
 * You can move with dedicated AP or not within same round. In _Fast_ mode you get full x1 BMR discount to traveled distance in the round when determining pace penalty.
 * You can move your token on a scene by dragging them and setting waypoints ( press F while dragging ) to mark change in direction during that movement segement.
 * If you make a mistake select your token and press CTRL-Z. Each CTRL-Z will undo 1 waypoint of movement back to the start of the phase.
+* Pressing "k" while dragging in Tactical or Fast mode will mark that movement as "Free" and exclude any distance moved from pace penalty or Charge calculations. In Tactical it also unlocks the drag clamp that restricts dragging the token freely.  Useful for Knock back or other in-game needs to move a token w/o impacting combat modifiers.
 
 ### Cycle Movement
 Press ( tab ) while token is in drag mode to cycle through movement modes.  

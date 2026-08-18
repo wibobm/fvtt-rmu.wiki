@@ -582,8 +582,8 @@ is. Try `'current'` so the macro falls back to your character's token.
 that actor. A GM must run it, or the actor's ownership must be changed.
 
 **"This attack was not found on the token for this macro"** - one of `attackName`,
-`specialization`, `chart`, or `handed` does not match. Print the actor's attacks with the
-console snippet in [section 3](#3-attacks) and copy the values exactly.
+`specialization`, `chart`, or `handed` does not match. Copy all four from the sheet
+exactly as it lists them.
 
 **"Skill ... not found"** - the skill name or specialization does not match the sheet.
 Names are matched case-insensitively, but spelling and specialization must agree.

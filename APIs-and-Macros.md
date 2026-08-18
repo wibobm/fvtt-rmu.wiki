@@ -102,7 +102,7 @@ attack dialog. `attackName` may be the attack's **name** or its **item id**.
 ```js
 game.system.api.rmuMacroAttackAction(
   'current',        // who attacks
-  'Arming Sword',   // attack name (or item id)
+  'Lucky Sword',   // attack name (or item id)
   '',               // specialization, '' when there is none
   'Arming Sword',   // attack chart name
   '1H'              // '1H', '2H', or '' when handedness does not apply

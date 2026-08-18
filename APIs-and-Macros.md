@@ -74,7 +74,7 @@ game.system.api.rmuMacroSkillAction('controlled', 'Climbing'); // must select a 
 ```
 
 If the intent cannot be resolved (nothing selected, two things targeted, unknown id) the
-macro posts a warning toast and stops. It never guesses.
+macro posts a warning notification and stops. It never guesses.
 
 ### 2.2 Permissions and awaiting
 
@@ -593,7 +593,7 @@ Names are matched case-insensitively, but spelling and specialization must agree
 [section 11](#deriving-the-objects-first).
 
 **Nothing happens at all** - open the console (F12). Failures are logged with an `rmu:`
-prefix, and most refusals also post a toast.
+prefix, and most refusals also post a notification.
 
 **A macro seems to finish before its chat card appears** - you did not `await` it. Add
 `await` in front of the call.

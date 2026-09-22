@@ -9,7 +9,8 @@
   * Select Absolute or Percentage for the type of maneuver roll.
   * Select the difficulty given by the GM.
   * If the maneuver is opposed, e.g., stalking vs. perception, click the Opposed Maneuver checkbox and enter the opposed roll value.
-  * If you have made a mediation (to gain a roll bonus) or fortitude (to potentially reduce injury penalties) maneuver roll, enter its results.
+  * If you have made a meditation maneuver roll (to gain a roll bonus), enter its results.
+  * A Fortitude maneuver roll needs no entry here: applying its chat-card result creates a Fortitude effect (see [[Conditions and effects]]) that every roll dialog picks up automatically while it lasts.
   * Enter any specific modifiers, such as how encumbrance or armor penalties should affect the roll (e.g. 3x when swimming).
   * Add any other modifiers not already shown.
 

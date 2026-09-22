@@ -65,27 +65,67 @@ You can change your defensive stance for dodge or block freely on or before you 
 round. After that the GM can edit your AP elections.
 
 ### Parry
-Parry is now automated and can be actioned via the combat tracker or the character sheet (Arms tab). The
-parry amount can be allocated at any time before the character rolls for the attack, as long as at least 1 AP
-has been spent on the attack. You can click on the parry chip to view the parry history for the current round.
+Parry is automated and can be actioned via the combat tracker or the character sheet (Arms tab).
+Pick what you parry with by clicking the **Next Parry** line (or the shield toggle on the Arms tab),
+spend at least 1 AP on melee, and the parry slider appears. The number above the slider (for
+example "25 of 82") shows how much you have set aside out of what your weapon has left this
+round - hover it (there is a small info icon) to see the full breakdown.
 
-
+<!-- SCREENSHOT NEEDS RETAKE: two-row Next Parry line (readout above, chip + slider + end label below) -->
 <img width="400" alt="parry" src="https://github.com/user-attachments/assets/69d12e23-d0fa-474e-9ecc-d1aa80b71567" />
 
-Any allocated parry amount counts towards all attacks from a single opponent, but can be split between
-different opponents if required, but a parry manoeuvre roll is required each time the parry is to be used beyond
-the first opponent. This manoeuvre can be initiated by clicking on the parry chip which will be flashing if a roll is
-required to utilise the parry against another opponent.
+The coloured chip shows where you stand, and the label at the end of the line says it in words:
 
+* **Green chip / "Ready"** - your parry will apply to the next attack.
+* **Amber chip / "Adjust"** - you are ready but nothing is allocated; slide the slider up or the
+  next attack gets no parry. Leaving it at 0 on purpose is a real tactic: let a weak attacker
+  swing and keep your parry for the dangerous one.
+* **Flashing chip + green "Roll" button** - a parry manoeuvre is owed. Click the **Roll**
+  button to roll it. (Clicking the chip itself opens your parry history.)
+* **"Missed"** - the roll failed. The next attack gets no new parry; after it resolves you may
+  roll again.
+* **"Out of OB"** - your weapon's offensive bonus is fully spent for the round.
+* **"Held"** - see [Hold Parry](#hold-parry-and-hold-block) below.
+
+Allocated parry counts against **all attacks from that opponent** for the rest of the round.
+Parrying a further opponent needs a fresh allocation and a successful parry manoeuvre. Attacks
+from your flank or rear reduce what a parry buys - the history shows the arithmetic (for
+example `80-25=55`: you spent 80, the flank ate 25, 55 defended you).
+
+Click any parry chip to open the **parry history**: one row per attack showing the parry that
+applied, with an info icon for the details, and click-to-ping the attacker. The GM gets repair
+tools in the same menu.
+
+<!-- SCREENSHOT NEEDS RETAKE: parry history menu with FOE / PARRY columns -->
 <img width="400" alt="parry_roll" src="https://github.com/user-attachments/assets/6a719855-9e2a-420a-8fd9-651f4a350c30" />
 
 ### Shield Block
-Shield block can be actioned via the combat tracker or the character sheet (Arms tab). Shield blocks are counted
-per attack, not per opponent, so if a single opponent has multiple attacks, a separate shield block
-has to be used against each attack. If a shield block is ready to use, a white shield symbol will appear on the
-tracker, with further shield block allocation greyed slightly after the first. Once the first shield block has been
-used, the shield symbol will flash to indicate that a shield manoeuvre is required to be able to utilise the next
-shield block against the next attack. A failed manoeuvre will consume a block slot.
+Shield block can be actioned via the combat tracker or the character sheet (Arms tab). You need
+a shield equipped **and a block stance declared** (Passive, Partial or Full - Partial and above
+need concentration). Blocks are counted **per attack**, not per opponent, so an opponent with
+several attacks needs a separate block against each one.
+
+The **Shield Block** line shows one chip per block your shield can attempt this round:
+
+* **Dashed outline** - a potential block, not yet rolled for.
+* **Green chip / "Ready"** - the next attack will be blocked. Your first block each round is
+  free; later ones must be unlocked with a shield manoeuvre.
+* **Flashing chip + green "Roll" button** - a shield manoeuvre is owed. Click **Roll**. A
+  failed roll still uses up a slot (it turns amber). For the GM, clicking the flashing chip
+  opens a menu to force the result instead.
+* **Solid, bordered chip** - a block already spent on an attack (click it to ping the attacker).
+* **"n of m used"** - shown at the end of the line once every block is consumed.
+* **"Not available"** - the shield cannot block this round: it is committed to parry, was used
+  to attack, or **no block stance is declared**. Hover the text to see which.
+* **"Held"** - see [Hold Block](#hold-parry-and-hold-block) below.
+
+### Hold Parry and Hold Block
+Sometimes you want to *save* a readied parry or block - let the weak attacker connect and keep
+your defense for the dangerous one. The GM menu on a ready parry or block offers **Hold
+Parry** / **Hold Block**: the next attack is deliberately not defended and does **not** consume
+what you have readied; the hold then releases by itself and you are ready again. The chip shows
+a hand icon and the end of the line reads **"Held"** while a hold is active. (Attacks the
+defense could never have applied to - from the rear, for instance - do not use up the hold.)
 
 ### Adrenal Maneuvers
 
@@ -133,6 +173,15 @@ While your preparing your spell you don't spend AP on the Spell Cast itself. You
 1st AP you spend on "Spell Cast" will stop the Spell Preparation so you don't have to end it manually. If you
 spend 1 AP on Spell Cast before being under a complete 1 round (4 AP) of Spell Preparation Concentration
 you won't get any credit for being under Spell Preparation Concentration in the spell casting dialog.
+
+### Free Actions
+
+Each combatant gets one **Free Action** (0 AP) per round from the Free Action menu;
+picking the same thing again later in the round costs 1 AP. Most free actions (drop an
+item, quick draw) complete the moment you pick them. **Fortitude** and **Perception**
+are different: the pick reserves the free action and stays open until you actually roll
+the skill - the roll completes it at 0 AP. Rolling with a real AP spend instead (a full
+Perception search) releases the unused reservation so your free action comes back.
 
 ### Talents
 

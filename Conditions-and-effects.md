@@ -2,6 +2,7 @@ On this page:
 
 * Conditions tab
   * Top of the Conditions tab
+  * Fortitude (gritting your teeth through the pain)
   * Middle of the Conditions tab
   * Bottom of the Conditions tab
 
@@ -30,6 +31,21 @@ In this example, the Big Angry Bear has 1 round of a -25 stun currently active a
 * **Other sources**
   * The Staggered and Prone states are calculated automatically from any damage applied from chat cards and can also be changed manually for other sources.
   * Total bleeding per round is calculated from all accumulated injuries shown in the the Injuries table at the bottom of the tab. If the [[Combat Tracker]] is active, bleed damage is applied automatically during the upkeep phase.
+
+### Fortitude (gritting your teeth through the pain)
+
+Rolling the **Fortitude** skill (Brawn) and pressing **Apply** on its chat card creates a
+Fortitude effect on this tab. While it lasts, it offsets a share of your injury penalties
+(hit loss, criticals, stun, fatigue - never grapple) on every roll automatically:
+
+* **Absolute Success** - the whole penalty on the first round, half after that.
+* **Success** - half. **Partial Success** - a quarter.
+* **Absolute Failure** - no effect; you take a plain -20 Fatigue instead.
+
+It runs one round per full 20 the roll cleared 101 (minimum one), only the most recent
+roll applies, and it ends with the combat. Nothing to enter in any dialog - attack,
+skill, and spell rolls all read it on their own and show a "Fortitude" line in the
+roll's breakdown.
 
 ### Middle of the Conditions tab
 

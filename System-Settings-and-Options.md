@@ -46,8 +46,10 @@ These are either Foundry-related or implement official optional rules within Cor
 * **Optional Treasure Law Extended Armor**: change costs, production times and maneuver penalties of torso armor so that a piecemeal suit of armor matches the full set in Core Law.
 * **Optional Multiple Spells in a Round**: allow more than one spell to be cast per round.
 * **Optional Open Rounds**: allow actions to cross between rounds.
+* **Charge Combined Minimum Pace**: when you and a charging opponent close head-on, your own movement adds to the combined charge speed only if your own pace is at least this fast; below it, only the opponent's distance counts (measured on your movement rates). The default, Creep, means any movement at all qualifies - the book rule, unchanged.
 * **Optional Hit Adjustment Due to Size**: larger creatures do more damage and smaller creatures do less damage.
 * **Optional Range Adjustment Due to Size**: larger ranged weapons have longer ranges, and vice versa.
 * **Optional Gritty Poison & Disease**: treat all characters and creatures as level 5 for resisting poisons and diseases.
+* **Meta-Gaming Reduction**: control how much mechanical detail chat cards show to players, and which cards are whispered. See [[Meta-Gaming Reduction]].
 * **Show Inspector Tab [GM only]**: enable the inspector tab which shows all Foundry items on an actor.
 * **Allow Late Racial Changes [GM only]**: allow the race of a character to be changed after initial character creation.

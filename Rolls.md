@@ -8,6 +8,7 @@ Most rolls follow the same pattern. Click the relevant button on the actor sheet
 * [[Scene attacks]]
 * [[Scene criticals]]
 * [[Scene conditions]]
+* [[Rolling from Chat]] (typing `/r` commands directly)
 
 ## Tooltips
 

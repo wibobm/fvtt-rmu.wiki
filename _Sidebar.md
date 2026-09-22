@@ -8,13 +8,13 @@
 
 ## Tutorials
 
-### [[System Settings and Options]]
-
 ### [[Using the Official Compendiums]]
 
 ### [[Using the Official Journals]]
 
 ### Set-up
+* [[System Settings and Options]]
+  * [[Meta-Gaming Reduction]]
 * [[Character Creation]]
 * [[Item Creation]]
   * [[Equipment]]
@@ -34,6 +34,9 @@
   * [[Scene Attacks]]
   * [[Scene Criticals]]
   * [[Scene Conditions]]
+  * [[Rolling from Chat]]
+* Rolls - Creature Law
+  * [[Scene Encounters]]
 * [[Conditions and effects]]
 * [[Inventory]]
 * [[Talents]]
@@ -47,4 +50,5 @@
 
 ### Other
 * [[APIs and Macros]]
+  * [[Creature Law APIs and Macros]]
 * [[FAQ]]
